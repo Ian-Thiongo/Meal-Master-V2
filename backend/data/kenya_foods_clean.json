@@ -1,0 +1,4951 @@
+[
+  {
+    "code": "01009",
+    "name": "Breakfast cerea",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 125.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01010",
+    "name": "Breakfast cerea",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01011",
+    "name": "Buns, Currant",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.2,
+      "Sodium_mg": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01012",
+    "name": "Cake or cupcak",
+    "nutrients": {
+      "Energy_kcal": 46.0,
+      "Protein_g": 0.06,
+      "Fat_g": 0.14,
+      "Carbohydrate_g": 0.7,
+      "Fiber_g": 9.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01013",
+    "name": "Cake, Fruit",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 0.1,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.2,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01014",
+    "name": "Cake, Sponge,",
+    "nutrients": {
+      "Energy_kcal": 309.0,
+      "Protein_g": 0.04,
+      "Fat_g": 0.13,
+      "Carbohydrate_g": 0.5,
+      "Fiber_g": 9.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01015",
+    "name": "Cake, Sponge,",
+    "nutrients": {
+      "Energy_kcal": 73.0,
+      "Protein_g": 0.1,
+      "Fat_g": 0.25,
+      "Carbohydrate_g": 0.5,
+      "Fiber_g": 16.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01016",
+    "name": "Cakes (Various",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.03,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01018",
+    "name": "Maize, grain, w",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.01,
+      "Sodium_mg": 43.0,
+      "Energy_kcal": 0.02,
+      "Protein_g": 0.01,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.07,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01047",
+    "name": "Maize, grain, w",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 3.1,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01065",
+    "name": "Pasta, macaroni,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.46,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 10.0,
+      "Protein_g": 16.0,
+      "Fat_g": 57.0,
+      "Carbohydrate_g": 36.0,
+      "Fiber_g": 3.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01066",
+    "name": "Pasta, macaroni,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.46,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 10.0,
+      "Protein_g": 18.0,
+      "Fat_g": 60.0,
+      "Carbohydrate_g": 60.0,
+      "Fiber_g": 4.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01063",
+    "name": "Pasta, spaghetti,",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 9.0,
+      "Fat_g": 56.0,
+      "Carbohydrate_g": 30.0,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.9,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01064",
+    "name": "Pasta, spaghetti,",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 11.0,
+      "Fat_g": 59.0,
+      "Carbohydrate_g": 49.0,
+      "Fiber_g": 4.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.9,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01060",
+    "name": "Rice, parboiled, b",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.9,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 5.0,
+      "Protein_g": 10.0,
+      "Fat_g": 43.0,
+      "Carbohydrate_g": 35.0,
+      "Fiber_g": 4.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01034",
+    "name": "Rice, white, mille",
+    "nutrients": {
+      "Energy_kcal": 0.1,
+      "Protein_g": 0.57,
+      "Fat_g": 0.07,
+      "Carbohydrate_g": 36.2,
+      "Fiber_g": 0.35,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.01,
+      "Sodium_mg": 26.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01059",
+    "name": "Rice, white, mille",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.98,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 9.0,
+      "Protein_g": 8.0,
+      "Fat_g": 48.0,
+      "Carbohydrate_g": 20.0,
+      "Fiber_g": 8.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01036",
+    "name": "Scone, plain, com",
+    "nutrients": {
+      "Energy_kcal": 95.0,
+      "Protein_g": 87.0,
+      "Fat_g": 90.0,
+      "Carbohydrate_g": 0.09,
+      "Fiber_g": 0.1
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01039",
+    "name": "Sorghum, grain,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 42.0,
+      "Energy_kcal": 0.23,
+      "Protein_g": 0.02,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.09,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01055",
+    "name": "Sorghum, whole",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.4,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 6.0,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01056",
+    "name": "Sorghum, whole",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.4,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 7.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 1.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01041",
+    "name": "Teff, raw",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1490.0,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 5.0,
+      "Fat_g": 0.39,
+      "Carbohydrate_g": 0.27,
+      "Fiber_g": 3.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01043",
+    "name": "Wheat Flour (refi",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.1,
+      "Sodium_mg": 58.0,
+      "Energy_kcal": 0.01,
+      "Protein_g": 0.36,
+      "Fat_g": 0.07,
+      "Carbohydrate_g": 16.3,
+      "Fiber_g": 0.85
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01044",
+    "name": "Wheat, whole, fl",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 3.0,
+      "Fat_g": 0.43,
+      "Carbohydrate_g": 0.14,
+      "Fiber_g": 2.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "01045",
+    "name": "Wheat, whole, gr",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.1,
+      "Sodium_mg": 55.1,
+      "Energy_kcal": 0.02,
+      "Protein_g": 0.01,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02001",
+    "name": "Arrowroot, flour",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 33.0,
+      "Protein_g": 4.0,
+      "Fat_g": 7.0,
+      "Carbohydrate_g": 11.0,
+      "Fiber_g": 2.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02002",
+    "name": "Arrowroot, peele",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 461.0,
+      "Sodium_mg": 0.76,
+      "Energy_kcal": 3.0,
+      "Protein_g": 17.0,
+      "Fat_g": 0.22,
+      "Carbohydrate_g": 0.09,
+      "Fiber_g": 2.56
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02020",
+    "name": "Arrowroot, peele",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 3.0,
+      "Protein_g": 16.0,
+      "Fat_g": 0.17,
+      "Carbohydrate_g": 0.08,
+      "Fiber_g": 1.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02005",
+    "name": "Beet root, pe",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 10.0,
+      "Carbohydrate_g": 0.01,
+      "Fiber_g": 0.02
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02021",
+    "name": "Beet root, pe",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 7.0,
+      "Carbohydrate_g": 0.01,
+      "Fiber_g": 0.01,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.99,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02023",
+    "name": "Beet root, pe",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 6.0,
+      "Carbohydrate_g": 0.15,
+      "Fiber_g": 0.01,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.17,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02007",
+    "name": "Cassava, roo",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 8.0,
+      "Carbohydrate_g": 0.23,
+      "Fiber_g": 0.01
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02025",
+    "name": "Potato, Irish",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02026",
+    "name": "Potato, Irish",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 0.98,
+      "Protein_g": 2.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02010",
+    "name": "Radish, roun",
+    "nutrients": {
+      "Energy_kcal": 36.0,
+      "Protein_g": 22.0,
+      "Fat_g": 22.0,
+      "Carbohydrate_g": 103.0,
+      "Fiber_g": 32.27,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02022",
+    "name": "Beet root, pe",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 6.0,
+      "Carbohydrate_g": 0.01,
+      "Fiber_g": 0.01,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.06,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02012",
+    "name": "Radish, white",
+    "nutrients": {
+      "Energy_kcal": 3.0,
+      "Protein_g": 15.0,
+      "Fat_g": 0.03,
+      "Carbohydrate_g": 0.02,
+      "Fiber_g": 0.5
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02013",
+    "name": "Sweet potato,",
+    "nutrients": {
+      "Energy_kcal": 17.0,
+      "Protein_g": 100.0,
+      "Fat_g": 0.07,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02027",
+    "name": "Sweet potato,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02028",
+    "name": "Sweetpotato,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02015",
+    "name": "Sweet potato,",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 11.0,
+      "Fat_g": 0.07,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02029",
+    "name": "Sweet potato,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02016",
+    "name": "Taro, peeled, r",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 30.0,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "02030",
+    "name": "Yam, white, bo",
+    "nutrients": {
+      "Energy_kcal": 0.95,
+      "Protein_g": 2.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03001",
+    "name": "Beans, broad,",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 29.0,
+      "Fat_g": 0.56,
+      "Carbohydrate_g": 0.33,
+      "Fiber_g": 2.41
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03023",
+    "name": "Beans, broad,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 2.8,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03024",
+    "name": "Beans, broad,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.6,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03025",
+    "name": "Beans, broad,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 2.8,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03026",
+    "name": "Beans, broad,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.6,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03027",
+    "name": "Beans, broad, f",
+    "nutrients": {
+      "Energy_kcal": 0.95,
+      "Protein_g": 9.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03028",
+    "name": "Beans, cluster,",
+    "nutrients": {
+      "Energy_kcal": 0.95,
+      "Protein_g": 9.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03004",
+    "name": "Beans, kidney,",
+    "nutrients": {
+      "Energy_kcal": 0.02,
+      "Protein_g": 0.01,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.07,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.05,
+      "Sodium_mg": 23.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03029",
+    "name": "Beans, kidney,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 2.61,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03030",
+    "name": "Beans, kidney,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.33,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03031",
+    "name": "Beans, kidney,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 2.61,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03032",
+    "name": "Beans, kidney,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.33,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03033",
+    "name": "Beans, lima, d",
+    "nutrients": {
+      "Energy_kcal": 2.5,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03034",
+    "name": "Beans, lima, d",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.33,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03035",
+    "name": "Beans, lima, d",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 2.5,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03036",
+    "name": "Beans, lima, d",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.33,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03007",
+    "name": "Beans, shellie,",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 27.0,
+      "Fat_g": 90.7,
+      "Carbohydrate_g": 1.8,
+      "Fiber_g": 0.2,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 23.0,
+      "Sodium_mg": 11.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03037",
+    "name": "Bonavist, dry,",
+    "nutrients": {
+      "Energy_kcal": 2.61,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03038",
+    "name": "Bonavist, dry,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.13,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03039",
+    "name": "Bonavist, dry,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 2.61,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03040",
+    "name": "Bonavist, dry,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.13,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03042",
+    "name": "Chick peas, w",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 9.0,
+      "Sodium_mg": 5.0,
+      "Energy_kcal": 3.15,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03043",
+    "name": "Chick peas, w",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 13.0,
+      "Sodium_mg": 6.0,
+      "Energy_kcal": 2.25,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03044",
+    "name": "Chick peas, w",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 3.15,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03011",
+    "name": "Cowpeas, dry",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 0.0,
+      "Fat_g": 19.0,
+      "Carbohydrate_g": 0.9,
+      "Fiber_g": 0.15,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 603.0,
+      "Sodium_mg": 121.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03045",
+    "name": "Cowpeas, dry",
+    "nutrients": {
+      "Energy_kcal": 2.67,
+      "Protein_g": 7.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03047",
+    "name": "Cowpeas, dry",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.67,
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 7.0,
+      "Carbohydrate_g": 0.22,
+      "Fiber_g": 0.04
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03012",
+    "name": "Cowpeas, fres",
+    "nutrients": {
+      "Energy_kcal": 65.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.14,
+      "Fiber_g": 0.1
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03049",
+    "name": "Cowpeas, fres",
+    "nutrients": {
+      "Energy_kcal": 62.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.1,
+      "Fiber_g": 0.07,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.95
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03013",
+    "name": "Flour, soya, fu",
+    "nutrients": {
+      "Energy_kcal": 6.0,
+      "Protein_g": 0.0,
+      "Fat_g": 71.0,
+      "Carbohydrate_g": 0.8,
+      "Fiber_g": 0.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03015",
+    "name": "Garden peas,",
+    "nutrients": {
+      "Energy_kcal": 0.18,
+      "Protein_g": 0.17,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.84,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.12,
+      "Sodium_mg": 39.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03051",
+    "name": "Garden peas,",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 0.0,
+      "Fat_g": 24.0,
+      "Carbohydrate_g": 0.21,
+      "Fiber_g": 0.05,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03052",
+    "name": "Garden peas,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 4.25,
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 15.0,
+      "Carbohydrate_g": 0.17,
+      "Fiber_g": 0.04
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03053",
+    "name": "Garden peas,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.7,
+      "Energy_kcal": 2.0,
+      "Protein_g": 0.0,
+      "Fat_g": 24.0,
+      "Carbohydrate_g": 0.21,
+      "Fiber_g": 0.05
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03017",
+    "name": "Gram, black,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.13,
+      "Sodium_mg": 20.7,
+      "Energy_kcal": 0.01,
+      "Protein_g": 0.32,
+      "Fat_g": 0.03,
+      "Carbohydrate_g": 12.1,
+      "Fiber_g": 0.36
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03067",
+    "name": "Pigeon peas,",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 0.0,
+      "Fat_g": 100.0,
+      "Carbohydrate_g": 0.2,
+      "Fiber_g": 0.05,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03068",
+    "name": "Pigeon peas,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 3.2,
+      "Energy_kcal": 6.0,
+      "Protein_g": 0.0,
+      "Fat_g": 72.0,
+      "Carbohydrate_g": 0.18,
+      "Fiber_g": 0.04
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03069",
+    "name": "Pigeon peas,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.3,
+      "Energy_kcal": 8.0,
+      "Protein_g": 0.0,
+      "Fat_g": 100.0,
+      "Carbohydrate_g": 0.2,
+      "Fiber_g": 0.05
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "03070",
+    "name": "Pigeon peas,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 3.2,
+      "Energy_kcal": 6.0,
+      "Protein_g": 0.0,
+      "Fat_g": 72.0,
+      "Carbohydrate_g": 0.18,
+      "Fiber_g": 0.04
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04004",
+    "name": "Broccoli, tops",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 51.0,
+      "Sodium_mg": 25.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04044",
+    "name": "Broccoli, tops",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.11,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04045",
+    "name": "Broccoli, tops",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.04,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04005",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 32.0,
+      "Sodium_mg": 16.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04046",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.98,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04047",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.98,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04006",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.0,
+      "Sodium_mg": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04048",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.98,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04049",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.08,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04007",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04050",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.98,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04051",
+    "name": "Cabbage, leaf",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.93,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04008",
+    "name": "Capsicum (sw",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 55.0,
+      "Sodium_mg": 27.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04054",
+    "name": "Capsicum (sw",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.96,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04009",
+    "name": "Capsicum (sw",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 41.0,
+      "Sodium_mg": 21.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04055",
+    "name": "Capsicum (swe",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.87,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.0,
+      "Protein_g": 4.0,
+      "Fat_g": 25.0,
+      "Carbohydrate_g": 100.0,
+      "Fiber_g": 2.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04065",
+    "name": "Courgette, gree",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.9,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 19.0,
+      "Protein_g": 11.0,
+      "Fat_g": 34.0,
+      "Carbohydrate_g": 104.0,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04067",
+    "name": "Cowpea, lea",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.15,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04016",
+    "name": "Cucumber,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04017",
+    "name": "Eggplant / B",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04070",
+    "name": "Jute mallow",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.95,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04071",
+    "name": "Jute mallow",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.81,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04073",
+    "name": "Kale, Ethiop",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.15,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04074",
+    "name": "Kale (sukum",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.05,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04075",
+    "name": "Kale (sukum",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.15,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04021",
+    "name": "Leeks, bulb",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04076",
+    "name": "Leeks, bulb",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.83,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04022",
+    "name": "Lettuce, not",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04032",
+    "name": "Squash, butter",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 81.0,
+      "Protein_g": 17.0,
+      "Fat_g": 13.0,
+      "Carbohydrate_g": 56.0,
+      "Fiber_g": 48.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "04098",
+    "name": "Tomato, red, rip",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 199.0,
+      "Energy_kcal": 10.0,
+      "Protein_g": 7.0,
+      "Fat_g": 28.0,
+      "Carbohydrate_g": 81.0,
+      "Fiber_g": 20.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05001",
+    "name": "Apple, green s",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 11.0,
+      "Fat_g": 0.025,
+      "Carbohydrate_g": 0.01,
+      "Fiber_g": 0.1
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05002",
+    "name": "Apple, red, un",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 14.0,
+      "Fat_g": 0.02,
+      "Carbohydrate_g": 0.01,
+      "Fiber_g": 0.13
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05003",
+    "name": "Avocado, ripe",
+    "nutrients": {
+      "Energy_kcal": 0.01,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.02,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 9.56
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05005",
+    "name": "Baobab fruit,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05006",
+    "name": "Custard apple",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05007",
+    "name": "Date, dried",
+    "nutrients": {
+      "Energy_kcal": 4.0,
+      "Protein_g": 23.0,
+      "Fat_g": 0.03,
+      "Carbohydrate_g": 0.13,
+      "Fiber_g": 1.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05008",
+    "name": "Date, raw",
+    "nutrients": {
+      "Energy_kcal": 0.06,
+      "Protein_g": 0.7,
+      "Fat_g": 25.0,
+      "Carbohydrate_g": 25.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05009",
+    "name": "Doumpalm fruit, raw",
+    "nutrients": {
+      "Energy_kcal": 0.05,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05010",
+    "name": "Grapes, green, raw",
+    "nutrients": {
+      "Energy_kcal": 0.03,
+      "Protein_g": 0.2,
+      "Fat_g": 4.0,
+      "Carbohydrate_g": 4.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05013",
+    "name": "Lemon, juice, home squeezed",
+    "nutrients": {
+      "Energy_kcal": 0.02,
+      "Protein_g": 0.2,
+      "Fat_g": 11.0,
+      "Carbohydrate_g": 11.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05014",
+    "name": "Lemon peel, raw",
+    "nutrients": {
+      "Energy_kcal": 0.06,
+      "Protein_g": 0.4,
+      "Fat_g": 13.0,
+      "Carbohydrate_g": 13.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05015",
+    "name": "Lemon, pulp, raw",
+    "nutrients": {
+      "Energy_kcal": 0.03,
+      "Protein_g": 0.2,
+      "Fat_g": 11.0,
+      "Carbohydrate_g": 11.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05016",
+    "name": "Lime, juice",
+    "nutrients": {
+      "Energy_kcal": 0.03,
+      "Protein_g": 0.2,
+      "Fat_g": 6.0,
+      "Carbohydrate_g": 6.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05026",
+    "name": "Passion Fruit, juice",
+    "nutrients": {
+      "Calcium_mg": 13.0,
+      "Iron_mg": 0.4,
+      "Zinc_mg": 0.3,
+      "Sodium_mg": 10.0,
+      "Energy_kcal": 538.0,
+      "Protein_g": 0.01,
+      "Fat_g": 1.5,
+      "Carbohydrate_g": 8.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05027",
+    "name": "Peach, yellow-fleshed, unpeeled, raw",
+    "nutrients": {
+      "Calcium_mg": 5.0,
+      "Iron_mg": 0.3,
+      "Zinc_mg": 0.11,
+      "Sodium_mg": 2.0,
+      "Energy_kcal": 157.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.8,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05028",
+    "name": "Pear, unpeeled, raw",
+    "nutrients": {
+      "Calcium_mg": 8.0,
+      "Iron_mg": 0.3,
+      "Zinc_mg": 0.08,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 14.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 7.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05030",
+    "name": "Pineapple, raw",
+    "nutrients": {
+      "Calcium_mg": 16.0,
+      "Iron_mg": 0.4,
+      "Zinc_mg": 0.37,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 31.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.12,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 2.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05031",
+    "name": "Plum, purple skin, raw",
+    "nutrients": {
+      "Calcium_mg": 10.0,
+      "Iron_mg": 0.4,
+      "Zinc_mg": 0.1,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 74.0,
+      "Protein_g": 0.06,
+      "Fat_g": 0.5,
+      "Carbohydrate_g": 1.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05032",
+    "name": "Pomegranate, raw",
+    "nutrients": {
+      "Calcium_mg": 12.0,
+      "Iron_mg": 0.8,
+      "Zinc_mg": 0.4,
+      "Sodium_mg": 4.0,
+      "Energy_kcal": 53.0,
+      "Protein_g": 0.06,
+      "Fat_g": 0.4,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 8.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05033",
+    "name": "Raspberry, raw",
+    "nutrients": {
+      "Calcium_mg": 27.0,
+      "Iron_mg": 0.8,
+      "Zinc_mg": 0.32,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 30.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.3,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 4.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "05034",
+    "name": "Strawberry, raw",
+    "nutrients": {
+      "Calcium_mg": 19.0,
+      "Iron_mg": 0.6,
+      "Zinc_mg": 0.18,
+      "Sodium_mg": 3.0,
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.02,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 9.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06005",
+    "name": "Cheese, co",
+    "nutrients": {
+      "Energy_kcal": 44.0,
+      "Protein_g": 0.29,
+      "Fat_g": 0.5,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 3.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06006",
+    "name": "Cheese, co",
+    "nutrients": {
+      "Energy_kcal": 12.0,
+      "Protein_g": 0.27,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 12.0,
+      "Fiber_g": 12.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06007",
+    "name": "Cream, pu",
+    "nutrients": {
+      "Energy_kcal": 118.0,
+      "Protein_g": 0.12,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 64.0,
+      "Fiber_g": 64.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06008",
+    "name": "Ghee (cow",
+    "nutrients": {
+      "Energy_kcal": 480.0,
+      "Protein_g": 0.01,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06009",
+    "name": "Ice cream,",
+    "nutrients": {
+      "Energy_kcal": 190.0,
+      "Protein_g": 0.29,
+      "Fat_g": 0.7,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 10.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06010",
+    "name": "Ice cream,",
+    "nutrients": {
+      "Energy_kcal": 23.0,
+      "Protein_g": 0.19,
+      "Fat_g": 0.2,
+      "Carbohydrate_g": 16.0,
+      "Fiber_g": 16.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06011",
+    "name": "Ice cream,",
+    "nutrients": {
+      "Energy_kcal": 190.0,
+      "Protein_g": 0.27,
+      "Fat_g": 0.4,
+      "Carbohydrate_g": 11.0,
+      "Fiber_g": 11.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06012",
+    "name": "Ice cream,",
+    "nutrients": {
+      "Energy_kcal": 190.0,
+      "Protein_g": 0.25,
+      "Fat_g": 0.7,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 10.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06013",
+    "name": "Ice cream,",
+    "nutrients": {
+      "Energy_kcal": 186.0,
+      "Protein_g": 0.29,
+      "Fat_g": 0.7,
+      "Carbohydrate_g": 11.0,
+      "Fiber_g": 11.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06014",
+    "name": "Milk, came",
+    "nutrients": {
+      "Energy_kcal": 0.5,
+      "Protein_g": 7.04,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 28.8,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 3.34
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06027",
+    "name": "Milk, came",
+    "nutrients": {
+      "Energy_kcal": 16.0,
+      "Protein_g": 16.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.65,
+      "Fiber_g": 0.09,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06015",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06016",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Energy_kcal": 74.0,
+      "Protein_g": 70.0,
+      "Fat_g": 46.0,
+      "Carbohydrate_g": 0.1,
+      "Fiber_g": 0.5
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06017",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 4.0,
+      "Fat_g": 7.0,
+      "Carbohydrate_g": 0.45,
+      "Fiber_g": 1.64
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06019",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06028",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06020",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Energy_kcal": 0.83,
+      "Protein_g": 1.71,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 27.7,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.62
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06021",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Energy_kcal": 0.9,
+      "Protein_g": 1.8,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 29.9,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.54
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "06022",
+    "name": "Milk, cow,",
+    "nutrients": {
+      "Energy_kcal": 1.04,
+      "Protein_g": 1.36,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 26.7,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.54
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07003",
+    "name": "Beef, liver, raw",
+    "nutrients": {
+      "Energy_kcal": 46.1,
+      "Protein_g": 34.4,
+      "Fat_g": 2.52,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 13.4,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 2.52,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07004",
+    "name": "Beef, medium fat,",
+    "nutrients": {
+      "Energy_kcal": 0.59,
+      "Protein_g": 3.59,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 38.9,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 2.57
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07005",
+    "name": "Camel blood, raw",
+    "nutrients": {
+      "Energy_kcal": 74.0,
+      "Protein_g": 74.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.05
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07006",
+    "name": "Camel Meat, raw",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.0,
+      "Fat_g": 10.0,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07007",
+    "name": "Cow\u2019s blood, raw*",
+    "nutrients": {
+      "Energy_kcal": 74.0,
+      "Protein_g": 74.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.08,
+      "Fiber_g": 0.09
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07009",
+    "name": "Chicken, unespec",
+    "nutrients": {
+      "Energy_kcal": 12.3,
+      "Protein_g": 46.3,
+      "Fat_g": 23.2,
+      "Carbohydrate_g": 0.41,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 20.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07030",
+    "name": "Egg, chic",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07011",
+    "name": "Egg, chic",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.28,
+      "Sodium_mg": 20.4,
+      "Energy_kcal": 7.0,
+      "Protein_g": 41.8,
+      "Fat_g": 25.4,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07027",
+    "name": "Egg, chic",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 177.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.09,
+      "Carbohydrate_g": 0.41,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07028",
+    "name": "Egg, chic",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.88,
+      "Energy_kcal": 201.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.46,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07012",
+    "name": "Egg, chic",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 130.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 449.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.19,
+      "Carbohydrate_g": 0.4,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07029",
+    "name": "Egg, chic",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 1.0,
+      "Energy_kcal": 427.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.15,
+      "Carbohydrate_g": 0.32,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07014",
+    "name": "Goat, lea",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 4.69,
+      "Energy_kcal": 4.06,
+      "Protein_g": 38.0,
+      "Fat_g": 5.92,
+      "Carbohydrate_g": 4.69,
+      "Fiber_g": 0.25
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07043",
+    "name": "Goat, lea",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.67,
+      "Energy_kcal": 8.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.28,
+      "Fiber_g": 3.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "07044",
+    "name": "Goat, lea",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.69,
+      "Energy_kcal": 9.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.17,
+      "Carbohydrate_g": 0.3,
+      "Fiber_g": 5.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08012",
+    "name": "Sardine,",
+    "nutrients": {
+      "Energy_kcal": 13.0,
+      "Protein_g": 0.01,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 0.91,
+      "Fiber_g": 23.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 42.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08034",
+    "name": "Sardine,",
+    "nutrients": {
+      "Energy_kcal": 10.0,
+      "Protein_g": 0.01,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 0.7,
+      "Fiber_g": 19.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.85
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08035",
+    "name": "Sardine,",
+    "nutrients": {
+      "Energy_kcal": 14.0,
+      "Protein_g": 0.01,
+      "Fat_g": 0.06,
+      "Carbohydrate_g": 1.1,
+      "Fiber_g": 25.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.73
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08013",
+    "name": "Shark, ra",
+    "nutrients": {
+      "Energy_kcal": 1.1,
+      "Protein_g": 0.03,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 2.68,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 8.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08037",
+    "name": "Shark, st",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.03,
+      "Carbohydrate_g": 2.3,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.83
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08038",
+    "name": "Shark, gr",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.04,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 3.1,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.77
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08039",
+    "name": "Shark, b",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 3.1,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.83
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08014",
+    "name": "Tuna, ra",
+    "nutrients": {
+      "Energy_kcal": 18.0,
+      "Protein_g": 0.16,
+      "Fat_g": 0.15,
+      "Carbohydrate_g": 16.3,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 5.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08040",
+    "name": "Tuna, ste",
+    "nutrients": {
+      "Energy_kcal": 20.0,
+      "Protein_g": 0.15,
+      "Fat_g": 0.13,
+      "Carbohydrate_g": 14.3,
+      "Fiber_g": 2.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08041",
+    "name": "Tuna, gri",
+    "nutrients": {
+      "Energy_kcal": 22.0,
+      "Protein_g": 0.2,
+      "Fat_g": 0.18,
+      "Carbohydrate_g": 19.9,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.74
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "08042",
+    "name": "Tuna, bo",
+    "nutrients": {
+      "Energy_kcal": 20.0,
+      "Protein_g": 0.17,
+      "Fat_g": 0.18,
+      "Carbohydrate_g": 19.4,
+      "Fiber_g": 3.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09001",
+    "name": "Animal f",
+    "nutrients": {
+      "Energy_kcal": 3660.0,
+      "Protein_g": 1.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 99.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09002",
+    "name": "Corn oil",
+    "nutrients": {
+      "Energy_kcal": 0.16,
+      "Protein_g": 35.1,
+      "Fat_g": 0.35,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.79,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09003",
+    "name": "Fish liver",
+    "nutrients": {
+      "Energy_kcal": 30000.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09004",
+    "name": "Margarine,20%",
+    "nutrients": {
+      "Energy_kcal": 610.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09005",
+    "name": "Margarine,60%",
+    "nutrients": {
+      "Energy_kcal": 610.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 1.0,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09006",
+    "name": "Margarine,80%",
+    "nutrients": {
+      "Energy_kcal": 610.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 1.0,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09007",
+    "name": "Mustard seed o",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09008",
+    "name": "Olive oil",
+    "nutrients": {
+      "Energy_kcal": 11.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09009",
+    "name": "Peanut oil",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09010",
+    "name": "Red palm oil",
+    "nutrients": {
+      "Energy_kcal": 65800.0,
+      "Protein_g": 0.02,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09011",
+    "name": "Shortening, com",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09012",
+    "name": "Soya bean oil",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 6.78,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 0.11,
+      "Protein_g": 25.2,
+      "Fat_g": 0.27,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "09013",
+    "name": "Sun flower oil",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10001",
+    "name": "Bambara groun",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.04,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10002",
+    "name": "Coconut, fresh,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10003",
+    "name": "Coconut, fresh,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.03,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10004",
+    "name": "Coconut meat,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10005",
+    "name": "Jack fruit, seed,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 3.06,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 4.88,
+      "Protein_g": 16.3,
+      "Fat_g": 0.18,
+      "Carbohydrate_g": 0.06,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10006",
+    "name": "Mustard seeds,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10007",
+    "name": "Nut, almond, wi",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10009",
+    "name": "Nut, ground nu",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 0.02,
+      "Protein_g": 0.11,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10010",
+    "name": "Nut, macadam",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.17,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 24.0,
+      "Protein_g": 55.2,
+      "Fat_g": 2.43,
+      "Carbohydrate_g": 0.22,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10011",
+    "name": "Nut, pistachio",
+    "nutrients": {
+      "Energy_kcal": 187.0,
+      "Protein_g": 0.17,
+      "Fat_g": 1.2,
+      "Carbohydrate_g": 63.0,
+      "Fiber_g": 63.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10013",
+    "name": "Seed, pumpki",
+    "nutrients": {
+      "Energy_kcal": 228.0,
+      "Protein_g": 0.16,
+      "Fat_g": 1.6,
+      "Carbohydrate_g": 56.0,
+      "Fiber_g": 56.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10014",
+    "name": "Seed, sesame",
+    "nutrients": {
+      "Energy_kcal": 0.02,
+      "Protein_g": 0.43,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "10016",
+    "name": "Water Melon,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.2,
+      "Sodium_mg": 0.12
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "11001",
+    "name": "Honey, Raw",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "11002",
+    "name": "Sugarcane, J",
+    "nutrients": {
+      "Energy_kcal": 10.34,
+      "Protein_g": 0.04,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 45.0,
+      "Fiber_g": 45.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "11003",
+    "name": "Sugar, white,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12001",
+    "name": "Beef, broth",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 1.0,
+      "Zinc_mg": 0.03,
+      "Sodium_mg": 0.01
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12002",
+    "name": "Coconut, fresh, water",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.05,
+      "Sodium_mg": 0.01
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12003",
+    "name": "Coffee, instant, dry powder or granules",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12004",
+    "name": "Drinking chocolate, powder",
+    "nutrients": {
+      "Energy_kcal": 9.0,
+      "Protein_g": 0.15,
+      "Fat_g": 0.5,
+      "Carbohydrate_g": 6.0,
+      "Fiber_g": 6.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12005",
+    "name": "Tea, chai, instant dry powder",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.99,
+      "Fat_g": 10.8,
+      "Carbohydrate_g": 103.0,
+      "Fiber_g": 103.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12006",
+    "name": "Water, tap",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12007",
+    "name": "Wine, Red",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12008",
+    "name": "Wine, White, Dry",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "12009",
+    "name": "Wine, White, Sweet",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13001",
+    "name": "Anise seed",
+    "nutrients": {
+      "Calcium_mg": 648.0,
+      "Iron_mg": 37.0,
+      "Zinc_mg": 5.3,
+      "Sodium_mg": 16.0,
+      "Energy_kcal": 0.34,
+      "Protein_g": 3.1,
+      "Fat_g": 10.0,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13002",
+    "name": "Baking powder, dry powder",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13003",
+    "name": "Baking soda (bicarbonate), dry",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13005",
+    "name": "Cardamom, seeds, ground",
+    "nutrients": {
+      "Calcium_mg": 383.0,
+      "Iron_mg": 14.0,
+      "Zinc_mg": 7.47,
+      "Sodium_mg": 18.0,
+      "Energy_kcal": 0.21,
+      "Protein_g": 1.1,
+      "Fat_g": 4.0,
+      "Carbohydrate_g": 4.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13006",
+    "name": "Chilli, fresh, raw",
+    "nutrients": {
+      "Calcium_mg": 15.0,
+      "Iron_mg": 1.2,
+      "Zinc_mg": 0.27,
+      "Sodium_mg": 3.0,
+      "Energy_kcal": 0.09,
+      "Protein_g": 0.9,
+      "Fat_g": 23.0,
+      "Carbohydrate_g": 23.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13007",
+    "name": "Chilli, dried",
+    "nutrients": {
+      "Calcium_mg": 142.0,
+      "Iron_mg": 6.2,
+      "Zinc_mg": 1.66,
+      "Sodium_mg": 19.0,
+      "Energy_kcal": 0.95,
+      "Protein_g": 6.9,
+      "Fat_g": 52.0,
+      "Carbohydrate_g": 52.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13008",
+    "name": "Cinnamon, dried, ground",
+    "nutrients": {
+      "Calcium_mg": 1183.0,
+      "Iron_mg": 8.3,
+      "Zinc_mg": 2.0,
+      "Sodium_mg": 17.0,
+      "Energy_kcal": 0.02,
+      "Protein_g": 1.3,
+      "Fat_g": 28.0,
+      "Carbohydrate_g": 28.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13009",
+    "name": "Cloves, dry, raw",
+    "nutrients": {
+      "Calcium_mg": 536.0,
+      "Iron_mg": 14.2,
+      "Zinc_mg": 1.13,
+      "Sodium_mg": 183.0,
+      "Energy_kcal": 0.08,
+      "Protein_g": 1.2,
+      "Fat_g": 20.0,
+      "Carbohydrate_g": 20.1,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13010",
+    "name": "Coconut, Milk",
+    "nutrients": {
+      "Energy_kcal": 82.4,
+      "Protein_g": 14.3,
+      "Fat_g": 1.8,
+      "Carbohydrate_g": 0.3,
+      "Fiber_g": 0.3,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.01,
+      "Sodium_mg": 0.02
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13011",
+    "name": "Coriander Leaves,",
+    "nutrients": {
+      "Energy_kcal": 3810.0,
+      "Protein_g": 0.1,
+      "Fat_g": 0.9,
+      "Carbohydrate_g": 62.0,
+      "Fiber_g": 62.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13012",
+    "name": "Coriander seed, dr",
+    "nutrients": {
+      "Energy_kcal": 122.0,
+      "Protein_g": 0.35,
+      "Fat_g": 3.4,
+      "Carbohydrate_g": 86.0,
+      "Fiber_g": 86.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13013",
+    "name": "Cumin seeds, drie",
+    "nutrients": {
+      "Energy_kcal": 527.0,
+      "Protein_g": 0.19,
+      "Fat_g": 3.2,
+      "Carbohydrate_g": 90.0,
+      "Fiber_g": 90.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13014",
+    "name": "Curry leaves, fresh",
+    "nutrients": {
+      "Energy_kcal": 7740.0,
+      "Protein_g": 0.17,
+      "Fat_g": 1.6,
+      "Carbohydrate_g": 94.0,
+      "Fiber_g": 94.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13015",
+    "name": "Curry powder",
+    "nutrients": {
+      "Energy_kcal": 965.0,
+      "Protein_g": 0.28,
+      "Fat_g": 3.5,
+      "Carbohydrate_g": 56.0,
+      "Fiber_g": 56.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13016",
+    "name": "Fenugreek leaves,",
+    "nutrients": {
+      "Energy_kcal": 7300.0,
+      "Protein_g": 0.26,
+      "Fat_g": 1.2,
+      "Carbohydrate_g": 75.0,
+      "Fiber_g": 75.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13017",
+    "name": "Fenugreek seeds,",
+    "nutrients": {
+      "Energy_kcal": 91.0,
+      "Protein_g": 0.29,
+      "Fat_g": 1.5,
+      "Carbohydrate_g": 57.0,
+      "Fiber_g": 57.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13018",
+    "name": "Garam masala",
+    "nutrients": {
+      "Energy_kcal": 340.0,
+      "Protein_g": 0.33,
+      "Fat_g": 2.5,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13019",
+    "name": "Garlic, peeled or unpeeled, fresh,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.4,
+      "Sodium_mg": 0.23
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13020",
+    "name": "Ginger, dried, ground",
+    "nutrients": {
+      "Calcium_mg": 152.0,
+      "Iron_mg": 24.3,
+      "Zinc_mg": 3.72,
+      "Sodium_mg": 50.0,
+      "Energy_kcal": 965.0,
+      "Protein_g": 0.27,
+      "Fat_g": 3.5,
+      "Carbohydrate_g": 88.0,
+      "Fiber_g": 88.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13021",
+    "name": "Green Ginger (Mature), fresh, raw",
+    "nutrients": {
+      "Calcium_mg": 46.8,
+      "Iron_mg": 1.9,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 18.0,
+      "Energy_kcal": 35.0,
+      "Protein_g": 0.06,
+      "Fat_g": 2.5,
+      "Carbohydrate_g": 30.0,
+      "Fiber_g": 30.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13023",
+    "name": "Onion, mature, red skinned, peeled,",
+    "nutrients": {
+      "Calcium_mg": 26.0,
+      "Iron_mg": 0.9,
+      "Zinc_mg": 0.16,
+      "Sodium_mg": 5.0,
+      "Energy_kcal": 10.0,
+      "Protein_g": 0.04,
+      "Fat_g": 0.3,
+      "Carbohydrate_g": 14.0,
+      "Fiber_g": 14.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13024",
+    "name": "Onion, spring, raw",
+    "nutrients": {
+      "Calcium_mg": 44.0,
+      "Iron_mg": 1.3,
+      "Zinc_mg": 0.3,
+      "Sodium_mg": 12.0,
+      "Energy_kcal": 632.0,
+      "Protein_g": 0.06,
+      "Fat_g": 0.6,
+      "Carbohydrate_g": 48.0,
+      "Fiber_g": 48.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13025",
+    "name": "Parsley, fresh, raw",
+    "nutrients": {
+      "Calcium_mg": 390.0,
+      "Iron_mg": 5.06,
+      "Zinc_mg": 0.88,
+      "Sodium_mg": 54.0,
+      "Energy_kcal": 4250.0,
+      "Protein_g": 0.04,
+      "Fat_g": 1.1,
+      "Carbohydrate_g": 55.0,
+      "Fiber_g": 55.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13026",
+    "name": "Pepper, ground, black, dry, raw",
+    "nutrients": {
+      "Calcium_mg": 463.0,
+      "Iron_mg": 19.4,
+      "Zinc_mg": 1.28,
+      "Sodium_mg": 25.0,
+      "Energy_kcal": 171.0,
+      "Protein_g": 0.14,
+      "Fat_g": 0.7,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 10.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13027",
+    "name": "Salt, Iodized",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13028",
+    "name": "Spice, mixed o",
+    "nutrients": {
+      "Energy_kcal": 656.0,
+      "Protein_g": 0.45,
+      "Fat_g": 4.9,
+      "Carbohydrate_g": 52.0,
+      "Fiber_g": 52.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13029",
+    "name": "Tamarind, fruit",
+    "nutrients": {
+      "Energy_kcal": 1.54,
+      "Protein_g": 0.18,
+      "Fat_g": 2.0,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 10.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13030",
+    "name": "Tamarind, fruit",
+    "nutrients": {
+      "Energy_kcal": 1.54,
+      "Protein_g": 0.07,
+      "Fat_g": 1.6,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 10.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13031",
+    "name": "Tomato, sauce",
+    "nutrients": {
+      "Energy_kcal": 260.0,
+      "Protein_g": 0.1,
+      "Fat_g": 1.3,
+      "Carbohydrate_g": 16.0,
+      "Fiber_g": 16.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13032",
+    "name": "Tomato, paste,",
+    "nutrients": {
+      "Energy_kcal": 1350.0,
+      "Protein_g": 0.13,
+      "Fat_g": 2.8,
+      "Carbohydrate_g": 17.0,
+      "Fiber_g": 17.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13033",
+    "name": "Tomato, soup,",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0,
+      "Energy_kcal": 130.0,
+      "Protein_g": 0.0,
+      "Fat_g": 1.3,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 3.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13034",
+    "name": "Turmeric, dried",
+    "nutrients": {
+      "Energy_kcal": 965.0,
+      "Protein_g": 0.23,
+      "Fat_g": 3.4,
+      "Carbohydrate_g": 85.0,
+      "Fiber_g": 85.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "13035",
+    "name": "Yeast, dry pow",
+    "nutrients": {
+      "Energy_kcal": 7.9,
+      "Protein_g": 4.9,
+      "Fat_g": 30.5,
+      "Carbohydrate_g": 19.3,
+      "Fiber_g": 6.6,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 4.0,
+      "Sodium_mg": 2.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "14001",
+    "name": "Grasshopper,",
+    "nutrients": {
+      "Energy_kcal": 71.9,
+      "Protein_g": 12.8,
+      "Fat_g": 0.3,
+      "Carbohydrate_g": 1.41,
+      "Fiber_g": 0.7,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 174.0,
+      "Zinc_mg": 1.04,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "14002",
+    "name": "Grasshopper,",
+    "nutrients": {
+      "Energy_kcal": 66.3,
+      "Protein_g": 16.3,
+      "Fat_g": 0.7,
+      "Carbohydrate_g": 1.3,
+      "Fiber_g": 0.9,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 94.0,
+      "Zinc_mg": 0.93,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "14003",
+    "name": "Termite, Dry,",
+    "nutrients": {
+      "Energy_kcal": 7.0,
+      "Protein_g": 43.6,
+      "Fat_g": 3.4,
+      "Carbohydrate_g": 5.5,
+      "Fiber_g": 5.4,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 100.0,
+      "Zinc_mg": 3.56,
+      "Sodium_mg": 0.08
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "14004",
+    "name": "Termite, Fresh",
+    "nutrients": {
+      "Energy_kcal": 36.8,
+      "Protein_g": 27.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 2.7,
+      "Fiber_g": 3.8,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 224.0,
+      "Zinc_mg": 4.18,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15001",
+    "name": "Uji wa mahind",
+    "nutrients": {
+      "Energy_kcal": 7.0,
+      "Protein_g": 3.0,
+      "Fat_g": 0.02,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 0.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15002",
+    "name": "Sorghum, Fin",
+    "nutrients": {
+      "Energy_kcal": 7.0,
+      "Protein_g": 3.0,
+      "Fat_g": 0.02,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 0.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15003",
+    "name": "Kaimati (Fried",
+    "nutrients": {
+      "Energy_kcal": 30.0,
+      "Protein_g": 1.0,
+      "Fat_g": 0.33,
+      "Carbohydrate_g": 0.25,
+      "Fiber_g": 2.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15004",
+    "name": "Mahamri (Swa",
+    "nutrients": {
+      "Energy_kcal": 41.0,
+      "Protein_g": 1.0,
+      "Fat_g": 0.43,
+      "Carbohydrate_g": 0.3,
+      "Fiber_g": 2.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15005",
+    "name": "Whole Maize",
+    "nutrients": {
+      "Energy_kcal": 31.0,
+      "Protein_g": 93.0,
+      "Fat_g": 7.0,
+      "Carbohydrate_g": 0.77,
+      "Fiber_g": 4.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15009",
+    "name": "Refined Maize",
+    "nutrients": {
+      "Energy_kcal": 33.0,
+      "Protein_g": 97.0,
+      "Fat_g": 8.0,
+      "Carbohydrate_g": 0.81,
+      "Fiber_g": 4.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15010",
+    "name": "Sorghum, Mai",
+    "nutrients": {
+      "Energy_kcal": 33.0,
+      "Protein_g": 92.0,
+      "Fat_g": 5.0,
+      "Carbohydrate_g": 0.44,
+      "Fiber_g": 5.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15012",
+    "name": "Cassava, Mille",
+    "nutrients": {
+      "Energy_kcal": 10.0,
+      "Protein_g": 47.0,
+      "Fat_g": 6.0,
+      "Carbohydrate_g": 0.12,
+      "Fiber_g": 1.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15013",
+    "name": "Cassava Porrid",
+    "nutrients": {
+      "Energy_kcal": 4.0,
+      "Protein_g": 39.0,
+      "Fat_g": 5.0,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 0.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 1.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15014",
+    "name": "Finger Millet P",
+    "nutrients": {
+      "Energy_kcal": 16.0,
+      "Protein_g": 52.0,
+      "Fat_g": 4.0,
+      "Carbohydrate_g": 0.16,
+      "Fiber_g": 2.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15015",
+    "name": "Bulrush Millet",
+    "nutrients": {
+      "Energy_kcal": 17.0,
+      "Protein_g": 55.0,
+      "Fat_g": 5.0,
+      "Carbohydrate_g": 0.77,
+      "Fiber_g": 7.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15016",
+    "name": "Rice Flour Por",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 26.0,
+      "Fat_g": 5.0,
+      "Carbohydrate_g": 0.11,
+      "Fiber_g": 1.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15017",
+    "name": "Omena Stew (",
+    "nutrients": {
+      "Energy_kcal": 44.0,
+      "Protein_g": 94.0,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 0.18,
+      "Fiber_g": 1.6
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15018",
+    "name": "\u201cBusara\u201d (Who",
+    "nutrients": {
+      "Energy_kcal": 20.0,
+      "Protein_g": 41.0,
+      "Fat_g": 4.0,
+      "Carbohydrate_g": 0.22,
+      "Fiber_g": 2.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15019",
+    "name": "White Chapati",
+    "nutrients": {
+      "Energy_kcal": 58.0,
+      "Protein_g": 1.0,
+      "Fat_g": 0.56,
+      "Carbohydrate_g": 0.36,
+      "Fiber_g": 3.6
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15020",
+    "name": "Brown Chapat",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 1.0,
+      "Fat_g": 0.29,
+      "Carbohydrate_g": 0.08,
+      "Fiber_g": 2.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15022",
+    "name": "Fried Egg (Ma",
+    "nutrients": {
+      "Energy_kcal": 192.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.11,
+      "Carbohydrate_g": 0.5,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15024",
+    "name": "Spanish Omel",
+    "nutrients": {
+      "Energy_kcal": 102.0,
+      "Protein_g": 102.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.28,
+      "Fiber_g": 0.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15027",
+    "name": "Pancakes (Cha",
+    "nutrients": {
+      "Energy_kcal": 76.0,
+      "Protein_g": 8.0,
+      "Fat_g": 0.4,
+      "Carbohydrate_g": 0.4,
+      "Fiber_g": 2.5
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15028",
+    "name": "Tosti Mayai (E",
+    "nutrients": {
+      "Energy_kcal": 106.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.14,
+      "Carbohydrate_g": 0.29,
+      "Fiber_g": 2.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15029",
+    "name": "Drop Scones",
+    "nutrients": {
+      "Energy_kcal": 89.0,
+      "Protein_g": 21.0,
+      "Fat_g": 0.33,
+      "Carbohydrate_g": 0.33,
+      "Fiber_g": 2.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15036",
+    "name": "Pilau (Spiced Ri",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 39.0,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 0.1,
+      "Fiber_g": 1.5
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15037",
+    "name": "Mseto wa Nden",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 9.0,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15038",
+    "name": "Mseto wa Maha",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 27.0,
+      "Fat_g": 0.06,
+      "Carbohydrate_g": 0.06,
+      "Fiber_g": 0.6
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15042",
+    "name": "Qita (Maize an",
+    "nutrients": {
+      "Energy_kcal": 63.0,
+      "Protein_g": 10.0,
+      "Fat_g": 0.35,
+      "Carbohydrate_g": 0.23,
+      "Fiber_g": 2.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15043",
+    "name": "Gurdo, Marqa (",
+    "nutrients": {
+      "Energy_kcal": 67.0,
+      "Protein_g": 24.0,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.2,
+      "Fiber_g": 1.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15044",
+    "name": "Mchuzi wa nde",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 46.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15045",
+    "name": "Mchuzi wa Mah",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 50.0,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15046",
+    "name": "Mchuzi wa Nde",
+    "nutrients": {
+      "Energy_kcal": 7.0,
+      "Protein_g": 40.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 0.6
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15047",
+    "name": "Nyirinyiri (Cam",
+    "nutrients": {
+      "Energy_kcal": 3.0,
+      "Protein_g": 15.0,
+      "Fat_g": 0.04,
+      "Carbohydrate_g": 0.31,
+      "Fiber_g": 8.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15049",
+    "name": "Ashir",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.02,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.1
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15051",
+    "name": "Ugali (Cassava,",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 4.0,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15053",
+    "name": "Githeri (stewed",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.06,
+      "Fiber_g": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15054",
+    "name": "Mukimo (Maize",
+    "nutrients": {
+      "Energy_kcal": 9.0,
+      "Protein_g": 52.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 0.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15055",
+    "name": "Githeri (Sautee",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 27.0,
+      "Fat_g": 0.12,
+      "Carbohydrate_g": 0.08,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15058",
+    "name": "Stewed Potato",
+    "nutrients": {
+      "Energy_kcal": 7.0,
+      "Protein_g": 40.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15060",
+    "name": "Githeri (Fresh b",
+    "nutrients": {
+      "Energy_kcal": 13.0,
+      "Protein_g": 76.0,
+      "Fat_g": 0.13,
+      "Carbohydrate_g": 0.09,
+      "Fiber_g": 1.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15061",
+    "name": "Mashed Potato",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 49.0,
+      "Fat_g": 0.06,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15062",
+    "name": "Mukimo wa Nj",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 12.0,
+      "Fat_g": 0.15,
+      "Carbohydrate_g": 0.07,
+      "Fiber_g": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15063",
+    "name": "Groundnut Sau",
+    "nutrients": {
+      "Energy_kcal": 28.0,
+      "Protein_g": 2.0,
+      "Fat_g": 0.28,
+      "Carbohydrate_g": 0.21,
+      "Fiber_g": 5.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15065",
+    "name": "Vinolo (Banana",
+    "nutrients": {
+      "Energy_kcal": 16.0,
+      "Protein_g": 1.0,
+      "Fat_g": 0.12,
+      "Carbohydrate_g": 0.08,
+      "Fiber_g": 0.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15068",
+    "name": "Wukunu (Swee",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 8.0,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.04,
+      "Fiber_g": 0.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15069",
+    "name": "Mushenye (Gre",
+    "nutrients": {
+      "Energy_kcal": 3.0,
+      "Protein_g": 16.0,
+      "Fat_g": 0.15,
+      "Carbohydrate_g": 0.07,
+      "Fiber_g": 1.6
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15072",
+    "name": "Tsiswa (Stewed",
+    "nutrients": {
+      "Energy_kcal": 96.0,
+      "Protein_g": 10.0,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 3.15,
+      "Fiber_g": 2.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15073",
+    "name": "Ingokho (Fried",
+    "nutrients": {
+      "Energy_kcal": 134.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.18,
+      "Carbohydrate_g": 0.25,
+      "Fiber_g": 12.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15077",
+    "name": "Thabai / Thaa (",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 4.0,
+      "Fat_g": 0.01,
+      "Carbohydrate_g": 0.06,
+      "Fiber_g": 0.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15080",
+    "name": "Obwoba (Stew",
+    "nutrients": {
+      "Energy_kcal": 12.0,
+      "Protein_g": 69.0,
+      "Fat_g": 0.17,
+      "Carbohydrate_g": 0.35,
+      "Fiber_g": 2.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15081",
+    "name": "Chai ya Maziwa",
+    "nutrients": {
+      "Energy_kcal": 14.0,
+      "Protein_g": 6.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15083",
+    "name": "Kimanga cha",
+    "nutrients": {
+      "Energy_kcal": 3.0,
+      "Protein_g": 20.0,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 0.09,
+      "Fiber_g": 0.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15084",
+    "name": "Kimanga Cha",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 49.0,
+      "Fat_g": 0.13,
+      "Carbohydrate_g": 0.07,
+      "Fiber_g": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15085",
+    "name": "Ndoto (Saute",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 3.0,
+      "Fat_g": 0.08,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 1.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15087",
+    "name": "Beef Stew",
+    "nutrients": {
+      "Energy_kcal": 21.0,
+      "Protein_g": 89.0,
+      "Fat_g": 0.01,
+      "Carbohydrate_g": 0.2,
+      "Fiber_g": 3.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15090",
+    "name": "Kimanga cha",
+    "nutrients": {
+      "Energy_kcal": 8.0,
+      "Protein_g": 49.0,
+      "Fat_g": 0.12,
+      "Carbohydrate_g": 0.05,
+      "Fiber_g": 0.8
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15092",
+    "name": "Mchuzi wa M",
+    "nutrients": {
+      "Energy_kcal": 16.0,
+      "Protein_g": 93.0,
+      "Fat_g": 0.13,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.5
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15094",
+    "name": "Mseto wa Via",
+    "nutrients": {
+      "Energy_kcal": 4.0,
+      "Protein_g": 23.0,
+      "Fat_g": 0.02,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15095",
+    "name": "Likhanga (Ste",
+    "nutrients": {
+      "Energy_kcal": 18.0,
+      "Protein_g": 96.0,
+      "Fat_g": 0.02,
+      "Carbohydrate_g": 0.15,
+      "Fiber_g": 2.4
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15096",
+    "name": "Fried tilapia",
+    "nutrients": {
+      "Energy_kcal": 24.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.09,
+      "Carbohydrate_g": 0.35,
+      "Fiber_g": 7.5
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15097",
+    "name": "Stewed Gree",
+    "nutrients": {
+      "Energy_kcal": 13.0,
+      "Protein_g": 75.0,
+      "Fat_g": 0.03,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.3
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15102",
+    "name": "Aluru (Stewe",
+    "nutrients": {
+      "Energy_kcal": 58.0,
+      "Protein_g": 80.0,
+      "Fat_g": 0.06,
+      "Carbohydrate_g": 0.36,
+      "Fiber_g": 2.7
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15105",
+    "name": "Enriched Mas",
+    "nutrients": {
+      "Energy_kcal": 54.0,
+      "Protein_g": 38.0,
+      "Fat_g": 0.05,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15106",
+    "name": "Enriched Mas",
+    "nutrients": {
+      "Energy_kcal": 67.0,
+      "Protein_g": 48.0,
+      "Fat_g": 0.03,
+      "Carbohydrate_g": 0.03,
+      "Fiber_g": 0.2
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15107",
+    "name": "Stewed Nile P",
+    "nutrients": {
+      "Energy_kcal": 22.0,
+      "Protein_g": 68.0,
+      "Fat_g": 0.01,
+      "Carbohydrate_g": 0.01,
+      "Fiber_g": 1.6
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15108",
+    "name": "Stewed Goat",
+    "nutrients": {
+      "Energy_kcal": 29.0,
+      "Protein_g": 94.0,
+      "Fat_g": 0.11,
+      "Carbohydrate_g": 0.17,
+      "Fiber_g": 2.9
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15109",
+    "name": "Pan Fried Sweet",
+    "nutrients": {
+      "Energy_kcal": 9550.0,
+      "Protein_g": 0.07,
+      "Fat_g": 1.2,
+      "Carbohydrate_g": 11.0,
+      "Fiber_g": 11.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15111",
+    "name": "Kimito (Mashed",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.06,
+      "Fat_g": 1.0,
+      "Carbohydrate_g": 58.0,
+      "Fiber_g": 58.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15112",
+    "name": "Arrowroot Stew",
+    "nutrients": {
+      "Energy_kcal": 570.0,
+      "Protein_g": 0.05,
+      "Fat_g": 1.1,
+      "Carbohydrate_g": 13.0,
+      "Fiber_g": 13.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15113",
+    "name": "Sweet Potatoes",
+    "nutrients": {
+      "Energy_kcal": 3160.0,
+      "Protein_g": 0.04,
+      "Fat_g": 1.1,
+      "Carbohydrate_g": 10.0,
+      "Fiber_g": 10.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15114",
+    "name": "Black Bean Stew",
+    "nutrients": {
+      "Energy_kcal": 30.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.4,
+      "Carbohydrate_g": 4.0,
+      "Fiber_g": 4.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15115",
+    "name": "Bean Stew with",
+    "nutrients": {
+      "Energy_kcal": 77.0,
+      "Protein_g": 0.11,
+      "Fat_g": 0.6,
+      "Carbohydrate_g": 47.0,
+      "Fiber_g": 47.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15116",
+    "name": "Mcheleng (Rice",
+    "nutrients": {
+      "Energy_kcal": 27.0,
+      "Protein_g": 0.14,
+      "Fat_g": 0.3,
+      "Carbohydrate_g": 9.0,
+      "Fiber_g": 9.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15117",
+    "name": "Pan Fried Arrow",
+    "nutrients": {
+      "Energy_kcal": 20.0,
+      "Protein_g": 0.1,
+      "Fat_g": 2.4,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15118",
+    "name": "Nyenyi (Mashed",
+    "nutrients": {
+      "Energy_kcal": 130.0,
+      "Protein_g": 0.05,
+      "Fat_g": 1.0,
+      "Carbohydrate_g": 54.0,
+      "Fiber_g": 54.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15119",
+    "name": "Finger Millet and",
+    "nutrients": {
+      "Energy_kcal": 10.0,
+      "Protein_g": 0.14,
+      "Fat_g": 0.4,
+      "Carbohydrate_g": 9.0,
+      "Fiber_g": 9.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15121",
+    "name": "Enriched Matok",
+    "nutrients": {
+      "Energy_kcal": 2.0,
+      "Protein_g": 0.04,
+      "Fat_g": 1.0,
+      "Carbohydrate_g": 14.0,
+      "Fiber_g": 14.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15123",
+    "name": "Oat Porridge (Uj",
+    "nutrients": {
+      "Energy_kcal": 5.0,
+      "Protein_g": 0.08,
+      "Fat_g": 0.1,
+      "Carbohydrate_g": 3.0,
+      "Fiber_g": 3.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15124",
+    "name": "Enriched Manda",
+    "nutrients": {
+      "Energy_kcal": 21.0,
+      "Protein_g": 105.0,
+      "Fat_g": 80.0,
+      "Carbohydrate_g": 0.66,
+      "Fiber_g": 2.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15125",
+    "name": "Basic Mandazi (E",
+    "nutrients": {
+      "Energy_kcal": 1.0,
+      "Protein_g": 0.29,
+      "Fat_g": 3.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 17.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15126",
+    "name": "Stewed Split Dal",
+    "nutrients": {
+      "Energy_kcal": 105.0,
+      "Protein_g": 0.03,
+      "Fat_g": 0.3,
+      "Carbohydrate_g": 31.0,
+      "Fiber_g": 31.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15127",
+    "name": "Potato Curry",
+    "nutrients": {
+      "Energy_kcal": 120.0,
+      "Protein_g": 0.04,
+      "Fat_g": 0.9,
+      "Carbohydrate_g": 32.0,
+      "Fiber_g": 32.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15128",
+    "name": "Peas and Brinjal",
+    "nutrients": {
+      "Energy_kcal": 348.0,
+      "Protein_g": 0.09,
+      "Fat_g": 1.1,
+      "Carbohydrate_g": 56.0,
+      "Fiber_g": 56.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15130",
+    "name": "Rotli (Indian Cha",
+    "nutrients": {
+      "Energy_kcal": 25.0,
+      "Protein_g": 0.09,
+      "Fat_g": 2.2,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15131",
+    "name": "Potato Bhajia",
+    "nutrients": {
+      "Energy_kcal": 50.0,
+      "Protein_g": 0.09,
+      "Fat_g": 1.8,
+      "Carbohydrate_g": 81.0,
+      "Fiber_g": 81.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15132",
+    "name": "Chaas (Diluted Y",
+    "nutrients": {
+      "Energy_kcal": 16.0,
+      "Protein_g": 0.11,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 0.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15133",
+    "name": "Siro (Semolina &",
+    "nutrients": {
+      "Energy_kcal": 105.0,
+      "Protein_g": 0.18,
+      "Fat_g": 0.3,
+      "Carbohydrate_g": 9.0,
+      "Fiber_g": 9.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15134",
+    "name": "Minced Meat Ba",
+    "nutrients": {
+      "Energy_kcal": 79.0,
+      "Protein_g": 0.1,
+      "Fat_g": 1.4,
+      "Carbohydrate_g": 5.0,
+      "Fiber_g": 5.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15136",
+    "name": "Wheat Flour Por",
+    "nutrients": {
+      "Energy_kcal": 21.0,
+      "Protein_g": 60.0,
+      "Fat_g": 3.0,
+      "Carbohydrate_g": 0.24,
+      "Fiber_g": 1.0,
+      "Calcium_mg": 0.0,
+      "Iron_mg": 7.0,
+      "Zinc_mg": 0.05,
+      "Sodium_mg": 0.11
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15137",
+    "name": "Okra Meat Dish",
+    "nutrients": {
+      "Energy_kcal": 151.0,
+      "Protein_g": 0.1,
+      "Fat_g": 1.7,
+      "Carbohydrate_g": 13.0,
+      "Fiber_g": 13.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  },
+  {
+    "code": "15142",
+    "name": "Fir",
+    "nutrients": {
+      "Calcium_mg": 0.0,
+      "Iron_mg": 0.0,
+      "Zinc_mg": 0.0,
+      "Sodium_mg": 43.0,
+      "Energy_kcal": 2.0,
+      "Protein_g": 0.0,
+      "Fat_g": 0.0,
+      "Carbohydrate_g": 0.0,
+      "Fiber_g": 24.0
+    },
+    "source": "kenya_local",
+    "is_verified": true
+  }
+]

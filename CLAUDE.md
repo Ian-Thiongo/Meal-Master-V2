@@ -1,641 +1,618 @@
-# 🍽️ MEAL MASTER v2.0 - Project Documentation
+# 🍽️ MEAL MASTER V2.0 - Project Documentation
 
-## 🎯 Project Status: 95% COMPLETE - READY TO RUN ✅
+> **Your Personal Nutrition Guide for Kenya**
 
-**Last Updated:** January 17, 2026 (Updated by Claude)
-
----
-
-## ✅ COMPLETED FEATURES
-
-### Backend (Flask) - FULLY FUNCTIONAL ✅
-- [x] Project restructured to professional architecture (app factory pattern)
-- [x] Centralized extensions (`app/extensions.py`)
-- [x] Blueprint-based API routing
-- [x] Models: User, MealPlan, Meal, VerificationCode, Subscription, Payment, SearchUsage
-- [x] Services: PaymentService (Paystack + IntaSend M-Pesa), EmailService, TDEEService, SearchService
-- [x] Email verification flow (send-code → verify-code → signup)
-- [x] JWT Authentication working
-- [x] CORS configured for frontend
-- [x] **Kenya foods database loaded and searchable** 🇰🇪 ✅ (FIXED!)
-- [x] M-Pesa payment integration (IntaSend)
-- [x] Card payment integration (Paystack)
-- [x] Google OAuth setup
-- [x] Password reset flow
-
-### Frontend (Next.js 16) - ALL PAGES COMPLETE ✅
-- [x] Migrated from Vite + React to Next.js 16 with App Router
-- [x] Tailwind CSS v4 configured
-- [x] TanStack Query setup with custom hooks
-- [x] Auth context with JWT token management
-- [x] Framer Motion animations
-- [x] Multi-step signup flow (email → verify code → create account)
-- [x] Protected route layout
-- [x] **ALL 8 PAGES IMPLEMENTED** ✅
-
-### Pages Completed (8/8)
-| Page | Route | Status | Features |
-|------|-------|--------|----------|
-| Landing | `/` | ✅ Complete | Hero, features, CTA |
-| Login | `/login` | ✅ Complete | Email/password, Google OAuth |
-| Signup | `/signup` | ✅ Complete | 3-step verification flow |
-| Pricing | `/pricing` | ✅ Complete | Free/Pro plans, monthly/annual toggle |
-| Dashboard | `/dashboard` | ✅ Complete | Stats, progress bar, today's meals |
-| **Search** | `/search` | ✅ **Complete** | Food search, Kenya foods filter, add to meals |
-| **Profile** | `/profile` | ✅ **Complete** | User settings, TDEE calculator, body metrics |
-| **Checkout** | `/checkout` | ✅ **Complete** | M-Pesa STK Push, card payments |
-
-### Authentication & Security
-- [x] Email verification with 6-digit OTP
-- [x] JWT token stored in localStorage
-- [x] Protected routes redirect to login
-- [x] User session persists on refresh
-- [x] Password reset flow
-- [x] Google OAuth integration
-
-### Payments
-- [x] M-Pesa STK Push (IntaSend)
-- [x] Card payments (Paystack)
-- [x] Subscription management
-- [x] Payment status polling
-- [x] Free tier with limits
+A full-stack meal planning and nutrition tracking application designed for the Kenyan market, featuring local foods database, M-Pesa payments, and AI-powered meal suggestions.
 
 ---
 
-## 🔧 RECENT FIXES (This Session)
+## 📋 Table of Contents
 
-### 🎯 Major Fix: Kenya Foods Now Searchable! 🇰🇪
-**Problem:** Ugali, githeri, sukuma wiki, and other Kenyan foods weren't showing up in search.
-
-**Root Cause:** 
-```python
-# foods.py was looking for:
-kenya_foods_path = 'data/kenya_foods.json'  # ❌ Wrong filename
-
-# But the actual file was:
-kenya_foods_clean.json  # ✅ Correct
-```
-
-**Solution Applied:**
-- Updated `backend/app/api/foods.py` line 17 to use `kenya_foods_clean.json`
-- Added better error logging to show which files are found
-- Improved search to be case-insensitive
-
-**Result:** ✅ All 342 Kenya foods now load and are fully searchable!
-
-### 🗂️ Project Structure Verified
-- ✅ All backend files accounted for
-- ✅ All frontend pages exist and are complete
-- ✅ All services implemented
-- ✅ All models defined
-- ✅ Data files present
+- [Project Overview](#-project-overview)
+- [Tech Stack](#-tech-stack)
+- [Project Structure](#-project-structure)
+- [Feature Implementation Status](#-feature-implementation-status)
+- [Getting Started](#-getting-started)
+- [Environment Variables](#-environment-variables)
+- [API Endpoints](#-api-endpoints)
+- [Database Schema](#-database-schema)
+- [Architecture Decisions](#-architecture-decisions)
+- [Next Steps & Roadmap](#-next-steps--roadmap)
+- [Known Issues](#-known-issues)
+- [Contributing](#-contributing)
 
 ---
 
-## 📁 Complete Project Structure
+## 🎯 Project Overview
+
+### Vision
+Meal Master is Kenya's smartest nutrition tracking app, helping users:
+- Track daily food intake with local Kenyan foods
+- Calculate personalized TDEE (Total Daily Energy Expenditure)
+- Plan meals to achieve health goals (lose, maintain, or gain weight)
+- Access 300K+ foods including 342 verified Kenya local foods
+
+### Target Users
+- Health-conscious Kenyans
+- Fitness enthusiasts
+- People managing dietary conditions
+- Anyone wanting to eat healthier with local foods
+
+### Business Model
+- **Free Tier**: Basic food search (20/day), manual meal tracking, TDEE calculator
+- **Pro Monthly (KES 499)**: Unlimited search, AI suggestions, detailed macros
+- **Pro Annual (KES 4,999)**: Everything in Pro + 2 months free
+
+---
+
+## 🛠️ Tech Stack
+
+| Layer | Technology | Version | Purpose |
+|-------|------------|---------|---------|
+| **Backend** | Flask | 3.x | REST API, App Factory pattern |
+| **Frontend** | Next.js | 16 | SSR, App Router, React 18 |
+| **Database** | SQLite | 3.x | Development (PostgreSQL for prod) |
+| **ORM** | SQLAlchemy | 2.x | Database abstraction |
+| **Auth** | JWT + OAuth | - | Stateless authentication |
+| **State** | TanStack Query | 5.x | Server state management |
+| **Styling** | Tailwind CSS | 4.x | Utility-first CSS |
+| **Animations** | Framer Motion | 11.x | Declarative animations |
+| **Payments** | IntaSend + Paystack | - | M-Pesa STK Push + Cards |
+| **Search** | JSON + USDA API | - | Food search (Meilisearch planned) |
+
+---
+
+## 📁 Project Structure
+
 ```
 meal-master-v2/
-├── backend/
+│
+├── 📄 CLAUDE.md                    # This documentation file
+├── 📄 PROJECT_STRUCTURE.md         # Quick reference structure
+├── 📄 .env.template                # Environment variables template
+│
+├── 🐍 backend/                     # Flask Backend
 │   ├── app/
-│   │   ├── __init__.py          # Flask app factory ✅
-│   │   ├── config.py            # Configuration ✅
-│   │   ├── extensions.py        # Flask extensions (db, bcrypt, jwt) ✅
-│   │   ├── api/
-│   │   │   ├── __init__.py      # Blueprint registration ✅
-│   │   │   ├── auth.py          # Auth routes ✅
-│   │   │   ├── foods.py         # Food search routes ✅ (FIXED!)
-│   │   │   ├── meals.py         # Meal tracking routes ✅
-│   │   │   ├── oauth.py         # Google OAuth routes ✅
-│   │   │   └── payments.py      # M-Pesa/Card payments ✅
-│   │   ├── models/
-│   │   │   ├── __init__.py      # Model exports ✅
-│   │   │   ├── models.py        # User, Meal, MealPlan, VerificationCode ✅
-│   │   │   └── subscription.py  # Subscription, Payment, SearchUsage ✅
-│   │   └── services/
-│   │       ├── __init__.py      # ✅
-│   │       ├── email_service.py     # Email/verification codes ✅
-│   │       ├── tdee_service.py      # TDEE calculations ✅
-│   │       ├── payment_service.py   # Paystack & IntaSend ✅
-│   │       └── search_service.py    # Meilisearch (optional) ✅
+│   │   ├── __init__.py             # App factory (create_app)
+│   │   ├── config.py               # Configuration management
+│   │   ├── extensions.py           # Flask extensions (db, jwt, bcrypt)
+│   │   │
+│   │   ├── api/                    # API Blueprints
+│   │   │   ├── __init__.py         # Blueprint registration
+│   │   │   ├── auth.py             # Auth: login, signup, OTP, password reset
+│   │   │   ├── foods.py            # Food search: Kenya + USDA
+│   │   │   ├── meals.py            # Meal plans & tracking
+│   │   │   ├── oauth.py            # Google OAuth integration
+│   │   │   └── payments.py         # M-Pesa & card payments
+│   │   │
+│   │   ├── models/                 # SQLAlchemy Models
+│   │   │   ├── __init__.py         # Model exports
+│   │   │   ├── models.py           # User, MealPlan, Meal, VerificationCode
+│   │   │   └── subscription.py     # Subscription, Payment, SearchUsage
+│   │   │
+│   │   └── services/               # Business Logic
+│   │       ├── __init__.py
+│   │       ├── email_service.py    # OTP email sending
+│   │       ├── payment_service.py  # Paystack & IntaSend services
+│   │       ├── search_service.py   # Meilisearch service (optional)
+│   │       └── tdee_service.py     # BMR/TDEE calculations
+│   │
 │   ├── data/
-│   │   ├── kenya_foods_clean.json   # 342 Kenya foods ✅
-│   │   └── meal_master.db           # SQLite database
-│   ├── app.py                       # ⚠️ OLD VERSION - DELETE OR RENAME
-│   └── .env                         # ⚠️ NEEDS TO BE CREATED
+│   │   ├── kenya_foods_clean.json  # 342 Kenya local foods
+│   │   └── meal_master.db          # SQLite database
+│   │
+│   ├── run.py                      # Easy startup script
+│   └── .env                        # Environment variables (create this)
 │
-├── frontend-next/                   # Next.js 16 frontend
-│   ├── src/
-│   │   ├── app/
-│   │   │   ├── page.js              # Landing page ✅
-│   │   │   ├── layout.js            # Root layout ✅
-│   │   │   ├── globals.css          # Tailwind v4 styles ✅
-│   │   │   ├── pricing/page.js      # Pricing page ✅
-│   │   │   ├── checkout/page.js     # Checkout ✅ (EXISTS!)
-│   │   │   ├── (auth)/
-│   │   │   │   ├── login/page.js    # Login ✅
-│   │   │   │   └── signup/page.js   # Signup ✅
-│   │   │   └── (protected)/
-│   │   │       ├── layout.js        # Auth guard ✅
-│   │   │       ├── dashboard/page.js # Dashboard ✅
-│   │   │       ├── search/page.js   # Food search ✅ (EXISTS!)
-│   │   │       └── profile/page.js  # Profile ✅ (EXISTS!)
-│   │   ├── components/
-│   │   │   └── Providers.jsx        # TanStack Query + Auth ✅
-│   │   ├── hooks/
-│   │   │   ├── useAuth.js           # Auth context hook ✅
-│   │   │   └── useQueries.js        # TanStack Query hooks ✅
-│   │   └── lib/
-│   │       ├── api.js               # Axios client ✅
-│   │       └── queryClient.js       # Query configuration ✅
-│   ├── .env.local                   # API URL ✅
-│   ├── postcss.config.mjs           # PostCSS for Tailwind v4 ✅
-│   ├── next.config.mjs              # Next.js config ✅
-│   └── package.json                 # Dependencies ✅
-│
-├── run.py                           # ✨ NEW - Easy backend startup
-├── .env.template                    # ✨ NEW - Environment variables guide
-└── CLAUDE.md                        # This file
+└── ⚛️ frontend-next/               # Next.js Frontend
+    ├── src/
+    │   ├── app/                    # App Router pages
+    │   │   ├── layout.js           # Root layout (Outfit font, Providers)
+    │   │   ├── page.js             # Landing page (/)
+    │   │   ├── globals.css         # Tailwind v4 imports
+    │   │   │
+    │   │   ├── (auth)/             # Public auth routes
+    │   │   │   ├── login/page.js   # Login + Google OAuth
+    │   │   │   └── signup/page.js  # 3-step OTP signup
+    │   │   │
+    │   │   ├── (protected)/        # Auth-required routes
+    │   │   │   ├── layout.js       # Auth guard wrapper
+    │   │   │   ├── dashboard/page.js
+    │   │   │   ├── search/page.js
+    │   │   │   └── profile/page.js
+    │   │   │
+    │   │   ├── pricing/page.js     # Pricing plans
+    │   │   └── checkout/page.js    # Payment flow
+    │   │
+    │   ├── components/
+    │   │   └── Providers.jsx       # QueryClient + AuthProvider + Toaster
+    │   │
+    │   ├── hooks/
+    │   │   ├── useAuth.js          # Auth context & methods
+    │   │   └── useQueries.js       # TanStack Query hooks
+    │   │
+    │   └── lib/
+    │       ├── api.js              # Axios client with interceptors
+    │       └── queryClient.js      # Query configuration
+    │
+    ├── .env.local                  # Frontend env vars
+    ├── next.config.mjs
+    ├── postcss.config.mjs
+    ├── tailwind.config.js
+    └── package.json
 ```
 
 ---
 
-## 🚀 How to Run
+## ✅ Feature Implementation Status
+
+### Legend
+- ✅ **Implemented** - Feature is complete and working
+- 🟡 **Partial** - Feature exists but needs improvement
+- ❌ **Not Started** - Planned but not implemented
+- 🔄 **In Progress** - Currently being worked on
+
+### Core Features
+
+| Feature | Status | Notes |
+|---------|--------|-------|
+| Flask App Factory | ✅ | Clean architecture with blueprints |
+| Next.js App Router | ✅ | All pages implemented |
+| SQLite Database | ✅ | Models: User, MealPlan, Meal, Subscription, Payment |
+| JWT Authentication | ✅ | 24-hour token expiry |
+| Email OTP Verification | ✅ | 6-digit codes, 10-min expiry |
+| Password Reset Flow | ✅ | OTP-based reset |
+| Google OAuth | ✅ | Fixed redirect URI mismatch |
+| CORS Configuration | ✅ | Configured for localhost:3000 |
+
+### Food & Nutrition
+
+| Feature | Status | Notes |
+|---------|--------|-------|
+| Kenya Foods Database | ✅ | 342 verified local foods loaded |
+| Case-Insensitive Search | ✅ | Fixed - "ugali" and "Ugali" both work |
+| USDA Food Search | ✅ | Fallback for international foods |
+| Food Details API | ✅ | Nutrition info per food |
+| TDEE Calculator | ✅ | Mifflin-St Jeor equation |
+| BMR Calculation | ✅ | Based on weight, height, age, gender |
+| Activity Level Multipliers | ✅ | Sedentary to Extra Active |
+
+### Meal Tracking
+
+| Feature | Status | Notes |
+|---------|--------|-------|
+| Daily Meal Plans | ✅ | Auto-created for each day |
+| Add Food to Meals | ✅ | With servings multiplier |
+| Remove Food from Meals | ✅ | Working |
+| Calorie Progress Bar | ✅ | Visual daily progress |
+| Macro Tracking | 🟡 | Data stored, UI needs enhancement |
+
+### Payments (Kenya-Focused)
+
+| Feature | Status | Notes |
+|---------|--------|-------|
+| M-Pesa STK Push | ✅ | Via IntaSend API |
+| Card Payments | ✅ | Via Paystack |
+| Payment Status Polling | ✅ | 3-second intervals |
+| Subscription Management | ✅ | Free/Pro monthly/Pro annual |
+| Webhook Handlers | ✅ | IntaSend webhooks |
+| Search Usage Limits | 🟡 | Model exists, enforcement partial |
+
+### User Experience
+
+| Feature | Status | Notes |
+|---------|--------|-------|
+| Responsive Design | ✅ | Mobile-first with Tailwind |
+| Dark Theme | ✅ | Slate-900 based design |
+| Framer Motion Animations | ✅ | Page transitions, micro-interactions |
+| Toast Notifications | ✅ | react-hot-toast |
+| Loading States | ✅ | Skeleton/spinner states |
+| OTP Paste Support | ✅ | Auto-fill from clipboard |
+| OTP Auto-Submit | ✅ | Submits on 6th digit |
+| Session Persistence | ✅ | Email survives refresh during signup |
+
+### Not Yet Implemented
+
+| Feature | Status | Priority | Notes |
+|---------|--------|----------|-------|
+| Meilisearch Integration | ❌ | Medium | Service exists, needs setup |
+| AI Meal Suggestions | ❌ | High | Planned for Pro users |
+| Weekly Meal Prep Plans | ❌ | Medium | Generate weekly plans |
+| Data Export (CSV/PDF) | ❌ | Low | Export meal history |
+| PostgreSQL Migration | ❌ | High | For production |
+| Redis Caching | ❌ | Medium | Cache food searches |
+| Production Email (SendGrid) | ❌ | High | Currently prints to console |
+| Push Notifications | ❌ | Low | Meal reminders |
+| Social Features | ❌ | Low | Share progress |
+| Mobile Apps | ❌ | Future | React Native |
+
+---
+
+## 🚀 Getting Started
 
 ### Prerequisites
-1. Python 3.8+
-2. Node.js 18+
-3. pip and npm installed
 
-### First Time Setup
+- Python 3.8+
+- Node.js 18+
+- npm or yarn
 
-#### 1. Backend Setup
+### Quick Start
+
+#### 1. Clone & Setup Backend
+
 ```bash
-cd ~/meal-master-v2/backend
+cd meal-master-v2/backend
+
+# Create virtual environment (recommended)
+python -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
 
 # Install dependencies
 pip install flask flask-sqlalchemy flask-bcrypt flask-jwt-extended \
     flask-cors flask-migrate python-dotenv requests authlib
 
-# Create .env file (copy from .env.template)
+# Create .env file
 cp .env.template .env
-# Edit .env and add your API keys (see below)
+# Edit .env with your API keys
 
-# Delete the old app.py to avoid conflicts
-rm app.py
-# OR rename it: mv app.py app_old.py
+# Run backend
+python run.py
+# Server starts at http://localhost:5000
 ```
 
-#### 2. Frontend Setup
+#### 2. Setup Frontend
+
 ```bash
-cd ~/meal-master-v2/frontend-next
+cd meal-master-v2/frontend-next
 
 # Install dependencies
 npm install
-```
 
-### Running the App
-
-#### Terminal 1: Backend
-```bash
-cd ~/meal-master-v2/backend
-
-# Option 1: Using the new run.py (recommended)
-python run.py
-
-# Option 2: Using Flask CLI
-python -m flask run
-
-# Backend runs on http://localhost:5000
-# Health check: http://localhost:5000/api/health
-```
-
-#### Terminal 2: Frontend
-```bash
-cd ~/meal-master-v2/frontend-next
-
+# Run frontend
 npm run dev
-
-# Frontend runs on http://localhost:3000
+# Server starts at http://localhost:3000
 ```
 
-### Test the App
-1. Go to http://localhost:3000
-2. Click "Get Started" → Enter email → Get code from terminal → Complete signup
-3. Login and explore:
-   - Dashboard (stats, meals)
-   - Search (find foods, add to meals) 🇰🇪
-   - Profile (calculate TDEE)
-   - Pricing & Checkout
+#### 3. Test the App
+
+1. Open http://localhost:3000
+2. Click "Get Started" to signup
+3. Check terminal for OTP code (email not configured in dev)
+4. Complete signup and explore!
 
 ---
 
 ## 🔑 Environment Variables
 
-### Backend (`backend/.env`) - REQUIRED
+### Backend (`backend/.env`)
 
-**Minimum Required for Basic Functionality:**
 ```env
-# Flask basics
-SECRET_KEY=your-random-secret-key-change-this
-JWT_SECRET_KEY=your-jwt-secret-also-change-this
+# === REQUIRED ===
+SECRET_KEY=your-super-secret-key-change-in-production
+JWT_SECRET_KEY=another-secret-key-for-jwt-tokens
 FLASK_ENV=development
 
-# Database (SQLite - no config needed)
+# Database
 DATABASE_URL=sqlite:///meal_master.db
 
-# REQUIRED: USDA API for food search
-USDA_API_KEY=YOUR_USDA_API_KEY_HERE
-# Get free key at: https://fdc.nal.usda.gov/api-key-signup.html
+# USDA API (required for food search)
+USDA_API_KEY=your-usda-api-key
+# Get free key: https://fdc.nal.usda.gov/api-key-signup.html
 
-# Frontend URL
+# Frontend URL (for OAuth redirects)
 FRONTEND_URL=http://localhost:3000
-```
 
-**Optional but Recommended:**
-```env
-# Email (for OTP verification)
+# === OPTIONAL (for full functionality) ===
+
+# Google OAuth
+GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your-google-client-secret
+
+# Email (for OTP - if not set, codes print to terminal)
 EMAIL_HOST=smtp.gmail.com
 EMAIL_PORT=587
 EMAIL_USERNAME=your-email@gmail.com
 EMAIL_PASSWORD=your-gmail-app-password
 EMAIL_FROM=noreply@mealmaster.com
 
-# Google OAuth (optional)
-GOOGLE_CLIENT_ID=your-client-id.apps.googleusercontent.com
-GOOGLE_CLIENT_SECRET=your-client-secret
-
 # M-Pesa Payments (IntaSend)
 INTASEND_API_KEY=your-intasend-api-key
-INTASEND_PUBLISHABLE_KEY=your-intasend-pub-key
+INTASEND_PUBLISHABLE_KEY=your-intasend-publishable-key
 
 # Card Payments (Paystack)
-PAYSTACK_SECRET_KEY=your-paystack-secret-key
-PAYSTACK_PUBLIC_KEY=your-paystack-public-key
+PAYSTACK_SECRET_KEY=sk_test_xxxxx
+PAYSTACK_PUBLIC_KEY=pk_test_xxxxx
+
+# Meilisearch (optional - for advanced search)
+MEILISEARCH_URL=http://localhost:7700
+MEILISEARCH_MASTER_KEY=masterKey123
 ```
 
-### Frontend (`frontend-next/.env.local`) - ALREADY CONFIGURED ✅
+### Frontend (`frontend-next/.env.local`)
+
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:5000
 ```
 
 ---
 
-## ⚠️ CRITICAL ISSUES TO FIX BEFORE RUNNING
+## 📡 API Endpoints
 
-### 1. Duplicate app.py File
-**Problem:** You have two app.py files:
-- `backend/app.py` (old standalone version - **DON'T USE**)
-- `backend/app/__init__.py` (correct app factory - **USE THIS**)
+### Authentication
 
-**Solution:**
-```bash
-cd ~/meal-master-v2/backend
-rm app.py
-# OR: mv app.py app_old.py
+| Method | Endpoint | Description | Auth |
+|--------|----------|-------------|------|
+| POST | `/api/send-code` | Send OTP to email | No |
+| POST | `/api/verify-code` | Verify OTP code | No |
+| POST | `/api/signup` | Create account | No |
+| POST | `/api/login` | Login with email/password | No |
+| POST | `/api/reset-password` | Reset password with OTP | No |
+| GET | `/api/profile` | Get user profile | Yes |
+| PUT | `/api/profile` | Update user profile | Yes |
+
+### OAuth
+
+| Method | Endpoint | Description | Auth |
+|--------|----------|-------------|------|
+| GET | `/api/oauth/google/login` | Initiate Google OAuth | No |
+| GET | `/api/oauth/google/callback` | OAuth callback | No |
+| POST | `/api/oauth/google/token` | Verify Google token | No |
+
+### Foods
+
+| Method | Endpoint | Description | Auth |
+|--------|----------|-------------|------|
+| GET | `/api/food/search?q=` | Search foods | Yes |
+| GET | `/api/food/details/:id` | Get food details | Yes |
+| GET | `/api/food/kenya` | Get all Kenya foods | Yes |
+| GET | `/api/food/kenya/categories` | Get Kenya food categories | Yes |
+
+### Meals
+
+| Method | Endpoint | Description | Auth |
+|--------|----------|-------------|------|
+| GET | `/api/meals/plans/today` | Get today's meal plan | Yes |
+| GET | `/api/meals/plans` | Get all meal plans | Yes |
+| POST | `/api/meals/plans/:id/meals` | Add food to plan | Yes |
+| DELETE | `/api/meals/plans/:id/meals/:mealId` | Remove food | Yes |
+
+### Payments
+
+| Method | Endpoint | Description | Auth |
+|--------|----------|-------------|------|
+| GET | `/api/payments/plans` | Get subscription plans | No |
+| GET | `/api/payments/subscription` | Get user's subscription | Yes |
+| POST | `/api/payments/checkout/mpesa` | Initiate M-Pesa payment | Yes |
+| GET | `/api/payments/status/:ref` | Check payment status | Yes |
+| POST | `/api/payments/webhook/intasend` | IntaSend webhook | No |
+
+---
+
+## 🗄️ Database Schema
+
 ```
-
-**Then use `run.py` to start the backend** (cleaner and avoids conflicts)
-
-### 2. Missing .env File
-**Problem:** Backend won't start without environment variables.
-
-**Solution:**
-```bash
-cd ~/meal-master-v2/backend
-cp .env.template .env
-# Edit .env and fill in at least:
-# - SECRET_KEY (any random string)
-# - JWT_SECRET_KEY (different random string)
-# - USDA_API_KEY (get from https://fdc.nal.usda.gov/api-key-signup.html)
+┌─────────────────┐     ┌─────────────────┐
+│     users       │     │   meal_plans    │
+├─────────────────┤     ├─────────────────┤
+│ id (PK)         │────<│ id (PK)         │
+│ username        │     │ user_id (FK)    │
+│ email           │     │ date            │
+│ password_hash   │     │ tdee_target     │
+│ weight_kg       │     │ created_at      │
+│ height_cm       │     └────────┬────────┘
+│ age             │              │
+│ gender          │              │
+│ activity_level  │     ┌────────▼────────┐
+│ tdee            │     │     meals       │
+│ is_vegetarian   │     ├─────────────────┤
+│ is_vegan        │     │ id (PK)         │
+│ created_at      │     │ meal_plan_id(FK)│
+│ updated_at      │     │ food_name       │
+└────────┬────────┘     │ fdc_id          │
+         │              │ servings        │
+         │              │ calories        │
+┌────────▼────────┐     │ protein         │
+│  subscriptions  │     │ carbs           │
+├─────────────────┤     │ fats            │
+│ id (PK)         │     │ created_at      │
+│ user_id (FK)    │     └─────────────────┘
+│ plan            │
+│ status          │     ┌─────────────────┐
+│ starts_at       │     │verification_code│
+│ expires_at      │     ├─────────────────┤
+│ payment_method  │     │ id (PK)         │
+│ payment_ref     │     │ email           │
+│ auto_renew      │     │ code            │
+└─────────────────┘     │ purpose         │
+                        │ expires_at      │
+┌─────────────────┐     │ used            │
+│    payments     │     │ created_at      │
+├─────────────────┤     └─────────────────┘
+│ id (PK)         │
+│ user_id (FK)    │     ┌─────────────────┐
+│ reference       │     │  search_usage   │
+│ amount          │     ├─────────────────┤
+│ currency        │     │ id (PK)         │
+│ method          │     │ user_id (FK)    │
+│ invoice_id      │     │ date            │
+│ mpesa_reference │     │ count           │
+│ status          │     └─────────────────┘
+│ failure_reason  │
+│ plan            │
+│ created_at      │
+│ completed_at    │
+└─────────────────┘
 ```
-
-### 3. Get USDA API Key (Required for Food Search)
-**Why:** The app searches USDA's food database for nutritional info.
-
-**How to Get (Free):**
-1. Go to https://fdc.nal.usda.gov/api-key-signup.html
-2. Sign up with email
-3. Copy API key to `backend/.env`
-
----
-
-## ✅ WHAT'S WORKING NOW
-
-### Backend ✅
-- All API endpoints functional
-- Database models complete
-- Kenya foods loading and searchable (342 foods)
-- Email service configured
-- Payment integration ready
-- TDEE calculator working
-
-### Frontend ✅
-- All 8 pages implemented and beautiful
-- Authentication flow complete
-- Food search with Kenya filter
-- Profile with TDEE calculator
-- Checkout with M-Pesa integration
-- Responsive design
-
----
-
-## 📝 TODO - Optional Enhancements
-
-### High Priority (Core Functionality)
-- [ ] Configure email service for production (SendGrid/Mailgun)
-  - Currently prints OTP codes to terminal (fine for dev)
-- [ ] Get IntaSend API keys for M-Pesa payments
-- [ ] Test payment flow end-to-end
-
-### Medium Priority (Features)
-- [ ] Add more Kenya foods to database
-- [ ] Meal history and weekly reports
-- [ ] Food favorites/recent searches
-- [ ] Nutrition insights and recommendations
-
-### Low Priority (Polish)
-- [ ] Loading skeletons for better UX
-- [ ] Error boundaries
-- [ ] Custom 404 page
-- [ ] PWA support (offline mode)
-- [ ] Dark/light mode toggle
-
-### Production Deployment
-- [ ] Deploy backend to Railway/Render
-- [ ] Deploy frontend to Vercel
-- [ ] Use PostgreSQL instead of SQLite
-- [ ] Configure production email service
-- [ ] Set up Redis for caching
-- [ ] Add monitoring (Sentry)
-
----
-
-## 🎨 Design System
-
-### Color Palette
-- **Background:** `#0f172a` (slate-900)
-- **Cards:** `#1e293b` (slate-800)
-- **Borders:** `#334155` (slate-700)
-- **Primary:** `#7c3aed` → `#2563eb` (violet-600 → blue-600 gradient)
-- **Text:** `#f8fafc` (slate-50)
-- **Muted:** `#94a3b8` (slate-400)
-- **Success:** `#22c55e` (green-500)
-- **Error:** `#ef4444` (red-500)
-
-### Typography
-- **Font:** Outfit (Google Fonts)
-- **Headings:** Bold, 2xl-5xl
-- **Body:** Regular, base
-- **Small:** 12-14px for labels
-
-### Components
-- **Buttons:** Gradient primary, solid secondary, rounded-xl
-- **Inputs:** Dark bg, violet focus ring, rounded-xl
-- **Cards:** Rounded-2xl with subtle borders, slate-800
-- **Toasts:** Dark theme, top-right position (react-hot-toast)
 
 ---
 
 ## 🏗️ Architecture Decisions
 
-| Aspect | Choice | Reason |
-|--------|--------|--------|
-| Backend Framework | Flask | Lightweight, Python ecosystem, easy APIs |
-| Frontend Framework | Next.js 16 | SSR, App Router, better SEO, file-based routing |
-| CSS Framework | Tailwind v4 | Utility-first, new @import syntax, fast |
-| State Management | TanStack Query | Auto-caching, background refetch, less boilerplate |
+| Decision | Choice | Reason |
+|----------|--------|--------|
+| Backend Framework | Flask | Lightweight, flexible, excellent Python ecosystem |
+| Frontend Framework | Next.js 16 | SSR, SEO, App Router, great DX |
+| State Management | TanStack Query | Auto-caching, background refetch, less boilerplate than Redux |
+| Styling | Tailwind CSS v4 | Utility-first, rapid development, new @import syntax |
 | Animations | Framer Motion | Smooth, declarative, React-friendly |
-| Payments | IntaSend + Paystack | M-Pesa support for Kenya, card fallback |
-| Search | Simple JSON + USDA | Fast enough for MVP, Meilisearch for v2 |
-| Database | SQLite (dev) | File-based, no setup. PostgreSQL for prod |
-| Auth | JWT | Stateless, scalable, works with mobile |
+| Auth Strategy | JWT + OAuth | Stateless, scalable, works with mobile |
+| Payments | IntaSend + Paystack | M-Pesa STK Push for Kenya market |
+| Search | JSON + USDA | Fast enough for MVP, Meilisearch for scale |
+| Database (Dev) | SQLite | Zero config, file-based, easy development |
+| Database (Prod) | PostgreSQL | Reliable, scalable, industry standard |
 
 ---
 
-## 🐛 Known Issues & Status
+## 🗺️ Next Steps & Roadmap
 
-| Issue | Status | Notes |
-|-------|--------|-------|
-| Kenya foods not showing | ✅ **FIXED** | Changed filename in foods.py |
-| Profile page missing | ✅ **FIXED** | Page exists and is complete |
-| Search page missing | ✅ **FIXED** | Page exists and is complete |
-| Checkout page missing | ✅ **FIXED** | Page exists and is complete |
-| Email not configured | ⚠️ Dev Only | Codes print to terminal (fine for dev) |
-| Username display | ⚠️ Minor | Dashboard shows "there" instead of name |
-| Duplicate app.py | ⚠️ **Needs Fix** | Delete old app.py, use run.py |
-| Missing .env | ⚠️ **Needs Fix** | Create from .env.template |
+### 🔴 Phase 1: Production Ready (Priority: HIGH)
+
+| Task | Description | Effort |
+|------|-------------|--------|
+| Configure Production Email | Setup SendGrid/Mailgun for OTP emails | 2 hours |
+| PostgreSQL Migration | Replace SQLite for production | 3 hours |
+| Environment Validation | Ensure all env vars are set on startup | 1 hour |
+| Error Logging | Add Sentry for error tracking | 2 hours |
+| Rate Limiting | Prevent API abuse | 2 hours |
+| Input Validation | Sanitize all user inputs | 3 hours |
+
+### 🟡 Phase 2: Feature Enhancement (Priority: MEDIUM)
+
+| Task | Description | Effort |
+|------|-------------|--------|
+| Meilisearch Integration | Fast, typo-tolerant food search | 4 hours |
+| AI Meal Suggestions | Claude/GPT-powered meal recommendations | 8 hours |
+| Macro Tracking UI | Visual protein/carbs/fat breakdown | 4 hours |
+| Weekly Meal Planner | Plan entire week in advance | 6 hours |
+| Search Usage Enforcement | Limit free tier to 20 searches/day | 2 hours |
+| Food Favorites | Save frequently used foods | 3 hours |
+
+### 🟢 Phase 3: Scale & Polish (Priority: LOW)
+
+| Task | Description | Effort |
+|------|-------------|--------|
+| Redis Caching | Cache food searches and user sessions | 4 hours |
+| CDN for Static Assets | Faster load times | 2 hours |
+| Data Export | Export meals as CSV/PDF | 4 hours |
+| PWA Support | Installable web app | 3 hours |
+| Dark/Light Theme Toggle | User preference | 2 hours |
+| Onboarding Tutorial | First-time user guide | 4 hours |
+
+### 🔵 Phase 4: Future Features
+
+| Task | Description |
+|------|-------------|
+| Mobile Apps | React Native iOS/Android apps |
+| Social Features | Share progress, friend challenges |
+| Barcode Scanner | Scan food packages |
+| Restaurant Menu Integration | Track meals when eating out |
+| Wearable Integration | Sync with Fitbit, Apple Watch |
+| Nutritionist Marketplace | Connect with professionals |
 
 ---
 
-## 📚 Useful Commands
+## 🐛 Known Issues
 
-### Backend
-```bash
-cd ~/meal-master-v2/backend
+| Issue | Severity | Status | Workaround |
+|-------|----------|--------|------------|
+| Email codes print to terminal | Low | By Design | Configure SMTP for production |
+| Dashboard shows "there" not username | Low | Known | Profile fetch timing issue |
+| Old `app.py` causes conflicts | Medium | Document | Delete `backend/app.py` |
+| FRONTEND_URL defaults to Vite port | Low | Fixed | Set env var to :3000 |
 
-# Start server (recommended)
-python run.py
+---
 
-# Start server (alternative)
-python -m flask run
+## 🎨 Design System
 
-# Database migrations
-python -m flask db migrate -m "Migration message"
-python -m flask db upgrade
+### Colors
 
-# Python shell with app context
-python -m flask shell
+```css
+/* Background */
+--bg-primary: #0f172a;    /* slate-900 */
+--bg-secondary: #1e293b;  /* slate-800 */
+--bg-tertiary: #334155;   /* slate-700 */
+
+/* Text */
+--text-primary: #f8fafc;  /* slate-50 */
+--text-secondary: #94a3b8; /* slate-400 */
+--text-muted: #64748b;    /* slate-500 */
+
+/* Accent */
+--accent-primary: #7c3aed; /* violet-600 */
+--accent-secondary: #2563eb; /* blue-600 */
+--accent-gradient: linear-gradient(to right, #7c3aed, #2563eb);
+
+/* Status */
+--success: #22c55e;       /* green-500 */
+--error: #ef4444;         /* red-500 */
+--warning: #f59e0b;       /* amber-500 */
 ```
 
-### Frontend
-```bash
-cd ~/meal-master-v2/frontend-next
+### Typography
 
-# Development server
-npm run dev
+- **Font Family**: Outfit (Google Fonts)
+- **Headings**: Bold, 2xl-5xl
+- **Body**: Regular, base (16px)
+- **Small**: 12-14px for labels
 
-# Production build
-npm run build
+### Components
 
-# Start production server
-npm run start
-
-# Lint code
-npm run lint
-```
-
-### Both (Recommended)
-```bash
-# Terminal 1 (Backend)
-cd ~/meal-master-v2/backend && python run.py
-
-# Terminal 2 (Frontend)
-cd ~/meal-master-v2/frontend-next && npm run dev
-```
+- **Buttons**: Gradient primary, solid secondary, rounded-xl
+- **Inputs**: Dark bg, violet focus ring, rounded-xl
+- **Cards**: Rounded-2xl, slate-800 bg, slate-700 border
+- **Toasts**: Dark theme, top-right position
 
 ---
 
-## 🎓 Code Examples
+## 🤝 Contributing
 
-### Adding a New API Endpoint
-```python
-# backend/app/api/your_route.py
-from flask import Blueprint, request, jsonify
-from flask_jwt_extended import jwt_required, get_jwt_identity
+### Code Style
 
-your_bp = Blueprint('your_route', __name__)
+- **Python**: Follow PEP 8, use type hints
+- **JavaScript**: ESLint + Prettier
+- **Commits**: Conventional commits (feat:, fix:, docs:)
 
-@your_bp.route('/example', methods=['GET'])
-@jwt_required()
-def example():
-    user_id = get_jwt_identity()
-    return jsonify({'message': 'Hello!', 'user_id': user_id})
+### Branch Strategy
 
-# Register in backend/app/api/__init__.py
-from app.api.your_route import your_bp
-api_bp.register_blueprint(your_bp, url_prefix='/your-route')
-```
+- `main` - Production-ready code
+- `develop` - Integration branch
+- `feature/*` - New features
+- `fix/*` - Bug fixes
 
-### Using TanStack Query in Frontend
-```javascript
-// In useQueries.js
-export function useYourData() {
-  return useQuery({
-    queryKey: ['your-data'],
-    queryFn: async () => {
-      const { data } = await apiClient.get('/your-route/example');
-      return data;
-    },
-  });
-}
+### Pull Request Process
 
-// In your component
-import { useYourData } from '@/hooks/useQueries';
-
-export default function YourComponent() {
-  const { data, isLoading, error } = useYourData();
-  
-  if (isLoading) return <p>Loading...</p>;
-  if (error) return <p>Error!</p>;
-  
-  return <div>{data.message}</div>;
-}
-```
+1. Create feature branch from `develop`
+2. Make changes with tests
+3. Submit PR with description
+4. Code review required
+5. Merge after approval
 
 ---
 
-## 🎯 Project Milestones
+## 📞 Support
 
-### Phase 1: MVP (95% Complete) ✅
-- [x] User authentication
-- [x] Food search (Kenya + USDA)
-- [x] Meal tracking
-- [x] TDEE calculator
-- [x] Basic payments setup
-- [x] All core pages
-
-### Phase 2: Polish (Next)
-- [ ] Email in production
-- [ ] Payment testing
-- [ ] More Kenya foods
-- [ ] Better UX (loading states)
-
-### Phase 3: Advanced Features
-- [ ] AI meal suggestions
-- [ ] Weekly meal prep
-- [ ] Nutrition insights
-- [ ] Social features
-- [ ] Mobile apps
-
-### Phase 4: Scale
-- [ ] Production deployment
-- [ ] PostgreSQL + Redis
-- [ ] CDN for images
-- [ ] API rate limiting
-- [ ] Analytics
+- **Documentation**: This file + inline code comments
+- **Issues**: GitHub Issues (when public)
+- **Email**: support@mealmaster.co.ke (planned)
 
 ---
 
-## 🏆 Session Summary
+## 📜 License
 
-### Previous Session (Jan 15, 2026)
-1. ✅ Restructured backend to app factory
-2. ✅ Migrated frontend to Next.js 16
-3. ✅ Created authentication flow
-4. ✅ Built dashboard and pricing pages
-
-### Current Session (Jan 17, 2026)
-1. ✅ **FIXED Kenya foods search** (main issue resolved!)
-2. ✅ Verified all files present (search, profile, checkout exist!)
-3. ✅ Identified duplicate app.py issue
-4. ✅ Created run.py for easier backend startup
-5. ✅ Created .env.template with all required variables
-6. ✅ Comprehensive project analysis completed
-7. ✅ Updated documentation
-
-### What Changed This Session
-| Before | After |
-|--------|-------|
-| Kenya foods not loading | ✅ Fixed - all 342 foods searchable |
-| "Search/Profile/Checkout missing" | ✅ All pages exist and complete |
-| Unclear what files needed | ✅ Complete file inventory |
-| No .env template | ✅ Template created with all vars |
-| Confusing startup | ✅ Simple run.py script |
+This project is proprietary software. All rights reserved.
 
 ---
 
-## 📖 Additional Resources
+## 🙏 Acknowledgments
 
-### APIs Used
-- **USDA FoodData Central:** https://fdc.nal.usda.gov/
-- **IntaSend (M-Pesa):** https://intasend.com/
-- **Paystack (Cards):** https://paystack.com/
-- **Google OAuth:** https://console.cloud.google.com/
-
-### Documentation
-- **Flask:** https://flask.palletsprojects.com/
-- **Next.js 16:** https://nextjs.org/docs
-- **Tailwind v4:** https://tailwindcss.com/docs
-- **TanStack Query:** https://tanstack.com/query/latest
-- **Framer Motion:** https://www.framer.com/motion/
-
-### Deployment Guides
-- **Backend (Railway):** https://railway.app/
-- **Frontend (Vercel):** https://vercel.com/
-- **Database (Supabase):** https://supabase.com/
+- **USDA FoodData Central** - Food nutrition data
+- **Kenya National Bureau of Statistics** - Local food data reference
+- **IntaSend** - M-Pesa payment integration
+- **Paystack** - Card payment processing
+- **Anthropic Claude** - Development assistance
 
 ---
 
-## 💭 Developer Notes
-
-### Why Flask App Factory?
-- Easier testing (can create app with different configs)
-- Cleaner code organization
-- Avoids circular imports
-- Industry standard for production apps
-
-### Why Next.js App Router?
-- Better SEO with Server Components
-- File-based routing (simpler)
-- Built-in layouts and loading states
-- Future-proof (Pages Router is legacy)
-
-### Why TanStack Query?
-- Automatic background refetching
-- Built-in caching
-- Less boilerplate than Redux
-- Perfect for server state
-
-### Database Choice
-- **Dev:** SQLite (file-based, no setup)
-- **Prod:** PostgreSQL (reliable, scalable)
-- Migration is easy with SQLAlchemy
-
----
-
-*Last updated: January 17, 2026 - Post Kenya Foods Fix*
-*Status: 95% Complete - Ready to run with minimal setup*
-*Next: Configure .env, get API keys, test full flow*
-
----
-
+*Last Updated: January 18, 2026*
+*Version: 2.0.0*
+*Status: 95% MVP Complete - Ready for Production Prep*

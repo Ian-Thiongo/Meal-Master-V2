@@ -6,7 +6,7 @@ from flask import Flask
 from flask_cors import CORS
 from app.extensions import db, bcrypt, jwt, migrate
 from app.config import Config
-
+from app.api.oauth import init_oauth
 
 def create_app(config_class=Config):
     app = Flask(__name__)
@@ -17,6 +17,7 @@ def create_app(config_class=Config):
     bcrypt.init_app(app)
     jwt.init_app(app)
     migrate.init_app(app, db)
+    init_oauth(app)
     
     # CORS - Allow all for development
     CORS(app, 

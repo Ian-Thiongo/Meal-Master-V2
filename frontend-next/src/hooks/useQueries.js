@@ -75,9 +75,20 @@ export function useAddMeal() {
 
 export function useRemoveMeal() {
   const queryClient = useQueryClient();
-  
+
   return useMutation({
     mutationFn: ({ planId, mealId }) => mealsApi.removeMeal(planId, mealId),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: queryKeys.meals.today });
+    },
+  });
+}
+
+export function useGenerateMealPlan() {
+  const queryClient = useQueryClient();
+
+  return useMutation({
+    mutationFn: () => mealsApi.generatePlan(),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: queryKeys.meals.today });
     },

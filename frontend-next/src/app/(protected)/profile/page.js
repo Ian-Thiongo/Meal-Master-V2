@@ -9,6 +9,22 @@ import { useAuth } from '@/hooks/useAuth';
 import { apiClient } from '@/lib/api';
 import toast from 'react-hot-toast';
 
+// Conversion utilities
+const convertWeight = {
+  kgToLbs: (kg) => kg * 2.20462,
+  lbsToKg: (lbs) => lbs / 2.20462,
+};
+
+const convertHeight = {
+  cmToFtIn: (cm) => {
+    const totalInches = cm / 2.54;
+    const feet = Math.floor(totalInches / 12);
+    const inches = Math.round(totalInches % 12);
+    return { feet, inches };
+  },
+  ftInToCm: (feet, inches) => ((feet * 12) + inches) * 2.54,
+};
+
 export default function ProfilePage() {
   const router = useRouter();
   const { user, logout } = useAuth();
@@ -26,6 +42,15 @@ export default function ProfilePage() {
   });
   const [calculatedTDEE, setCalculatedTDEE] = useState(null);
 
+  // Unit system state
+  const [weightUnit, setWeightUnit] = useState('kg'); // 'kg' or 'lbs'
+  const [heightUnit, setHeightUnit] = useState('cm'); // 'cm' or 'ft'
+
+  // Display values for imperial (stored separately for ft/in input)
+  const [displayWeight, setDisplayWeight] = useState('');
+  const [displayHeightFeet, setDisplayHeightFeet] = useState('');
+  const [displayHeightInches, setDisplayHeightInches] = useState('');
+
   useEffect(() => {
     fetchProfile();
   }, []);
@@ -34,16 +59,35 @@ export default function ProfilePage() {
     setLoading(true);
     try {
       const { data } = await apiClient.get('/profile');
+      const weightKg = data.user?.weight || data.weight || '';
+      const heightCm = data.user?.height || data.height || '';
+
       setProfile({
         username: data.user?.username || data.username || '',
         email: data.user?.email || data.email || '',
         age: data.user?.age || data.age || '',
         gender: data.user?.gender || data.gender || 'male',
-        weight: data.user?.weight || data.weight || '',
-        height: data.user?.height || data.height || '',
+        weight: weightKg,
+        height: heightCm,
         activity_level: data.user?.activity_level || data.activity_level || 'moderate',
         goal: data.user?.goal || data.goal || 'maintain',
       });
+
+      // Set display values based on current unit
+      if (weightKg) {
+        setDisplayWeight(weightUnit === 'kg' ? weightKg : Math.round(convertWeight.kgToLbs(weightKg) * 10) / 10);
+      }
+      if (heightCm) {
+        if (heightUnit === 'cm') {
+          setDisplayHeightFeet('');
+          setDisplayHeightInches('');
+        } else {
+          const { feet, inches } = convertHeight.cmToFtIn(heightCm);
+          setDisplayHeightFeet(feet);
+          setDisplayHeightInches(inches);
+        }
+      }
+
       if (data.user?.tdee || data.tdee) {
         setCalculatedTDEE(data.user?.tdee || data.tdee);
       }
@@ -51,6 +95,70 @@ export default function ProfilePage() {
       console.error('Failed to fetch profile:', error);
     } finally {
       setLoading(false);
+    }
+  };
+
+  // Handle weight unit toggle
+  const handleWeightUnitChange = (newUnit) => {
+    if (newUnit === weightUnit) return;
+
+    if (profile.weight) {
+      if (newUnit === 'lbs') {
+        // Convert kg to lbs for display
+        setDisplayWeight(Math.round(convertWeight.kgToLbs(profile.weight) * 10) / 10);
+      } else {
+        // Display kg directly
+        setDisplayWeight(profile.weight);
+      }
+    }
+    setWeightUnit(newUnit);
+  };
+
+  // Handle height unit toggle
+  const handleHeightUnitChange = (newUnit) => {
+    if (newUnit === heightUnit) return;
+
+    if (profile.height) {
+      if (newUnit === 'ft') {
+        // Convert cm to ft/in for display
+        const { feet, inches } = convertHeight.cmToFtIn(profile.height);
+        setDisplayHeightFeet(feet);
+        setDisplayHeightInches(inches);
+      } else {
+        // Clear ft/in display values
+        setDisplayHeightFeet('');
+        setDisplayHeightInches('');
+      }
+    }
+    setHeightUnit(newUnit);
+  };
+
+  // Handle weight input change
+  const handleWeightChange = (value) => {
+    setDisplayWeight(value);
+    if (value) {
+      // Always store in kg
+      const kg = weightUnit === 'kg' ? parseFloat(value) : convertWeight.lbsToKg(parseFloat(value));
+      setProfile({ ...profile, weight: Math.round(kg * 10) / 10 });
+    } else {
+      setProfile({ ...profile, weight: '' });
+    }
+  };
+
+  // Handle height input change (cm)
+  const handleHeightCmChange = (value) => {
+    setProfile({ ...profile, height: value });
+  };
+
+  // Handle height input change (ft/in)
+  const handleHeightFtInChange = (feet, inches) => {
+    setDisplayHeightFeet(feet);
+    setDisplayHeightInches(inches);
+    if (feet || inches) {
+      const cm = convertHeight.ftInToCm(parseFloat(feet) || 0, parseFloat(inches) || 0);
+      setProfile({ ...profile, height: Math.round(cm) });
+    } else {
+      setProfile({ ...profile, height: '' });
     }
   };
 
@@ -100,6 +208,7 @@ export default function ProfilePage() {
         tdee: calculatedTDEE,
       });
       toast.success('Profile saved!');
+      router.push('/dashboard');
     } catch (error) {
       toast.error(error.response?.data?.error || 'Failed to save profile');
     } finally {
@@ -242,26 +351,105 @@ export default function ProfilePage() {
               </select>
             </div>
 
+            {/* Weight with unit toggle */}
             <div>
-              <label className="block text-sm text-slate-400 mb-1">Weight (kg)</label>
+              <div className="flex items-center justify-between mb-1">
+                <label className="text-sm text-slate-400">Weight</label>
+                <div className="flex bg-slate-700 rounded-lg p-0.5">
+                  <button
+                    type="button"
+                    onClick={() => handleWeightUnitChange('kg')}
+                    className={`px-2 py-0.5 text-xs rounded-md transition ${
+                      weightUnit === 'kg'
+                        ? 'bg-violet-600 text-white'
+                        : 'text-slate-400 hover:text-white'
+                    }`}
+                  >
+                    kg
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleWeightUnitChange('lbs')}
+                    className={`px-2 py-0.5 text-xs rounded-md transition ${
+                      weightUnit === 'lbs'
+                        ? 'bg-violet-600 text-white'
+                        : 'text-slate-400 hover:text-white'
+                    }`}
+                  >
+                    lbs
+                  </button>
+                </div>
+              </div>
               <input
                 type="number"
-                value={profile.weight}
-                onChange={(e) => setProfile({ ...profile, weight: e.target.value })}
-                placeholder="70"
+                value={weightUnit === 'kg' ? profile.weight : displayWeight}
+                onChange={(e) => handleWeightChange(e.target.value)}
+                placeholder={weightUnit === 'kg' ? '70' : '154'}
                 className="w-full px-4 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
               />
             </div>
 
+            {/* Height with unit toggle */}
             <div>
-              <label className="block text-sm text-slate-400 mb-1">Height (cm)</label>
-              <input
-                type="number"
-                value={profile.height}
-                onChange={(e) => setProfile({ ...profile, height: e.target.value })}
-                placeholder="175"
-                className="w-full px-4 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
-              />
+              <div className="flex items-center justify-between mb-1">
+                <label className="text-sm text-slate-400">Height</label>
+                <div className="flex bg-slate-700 rounded-lg p-0.5">
+                  <button
+                    type="button"
+                    onClick={() => handleHeightUnitChange('cm')}
+                    className={`px-2 py-0.5 text-xs rounded-md transition ${
+                      heightUnit === 'cm'
+                        ? 'bg-violet-600 text-white'
+                        : 'text-slate-400 hover:text-white'
+                    }`}
+                  >
+                    cm
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => handleHeightUnitChange('ft')}
+                    className={`px-2 py-0.5 text-xs rounded-md transition ${
+                      heightUnit === 'ft'
+                        ? 'bg-violet-600 text-white'
+                        : 'text-slate-400 hover:text-white'
+                    }`}
+                  >
+                    ft/in
+                  </button>
+                </div>
+              </div>
+              {heightUnit === 'cm' ? (
+                <input
+                  type="number"
+                  value={profile.height}
+                  onChange={(e) => handleHeightCmChange(e.target.value)}
+                  placeholder="175"
+                  className="w-full px-4 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+                />
+              ) : (
+                <div className="flex gap-2">
+                  <div className="flex-1">
+                    <input
+                      type="number"
+                      value={displayHeightFeet}
+                      onChange={(e) => handleHeightFtInChange(e.target.value, displayHeightInches)}
+                      placeholder="5"
+                      className="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+                    />
+                    <span className="text-xs text-slate-500 mt-0.5 block">ft</span>
+                  </div>
+                  <div className="flex-1">
+                    <input
+                      type="number"
+                      value={displayHeightInches}
+                      onChange={(e) => handleHeightFtInChange(displayHeightFeet, e.target.value)}
+                      placeholder="9"
+                      className="w-full px-3 py-2 bg-slate-700 border border-slate-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-violet-500"
+                    />
+                    <span className="text-xs text-slate-500 mt-0.5 block">in</span>
+                  </div>
+                </div>
+              )}
             </div>
           </div>
         </motion.div>

@@ -93,6 +93,7 @@ meal-master-v2/
 │   │   └── services/               # Business Logic
 │   │       ├── __init__.py
 │   │       ├── email_service.py    # OTP email sending
+│   │       ├── meal_generator.py   # TDEE-based meal plan generation
 │   │       ├── payment_service.py  # Paystack & IntaSend services
 │   │       ├── search_service.py   # Meilisearch service (optional)
 │   │       └── tdee_service.py     # BMR/TDEE calculations
@@ -112,14 +113,15 @@ meal-master-v2/
     │   │   ├── globals.css         # Tailwind v4 imports
     │   │   │
     │   │   ├── (auth)/             # Public auth routes
-    │   │   │   ├── login/page.js   # Login + Google OAuth
-    │   │   │   └── signup/page.js  # 3-step OTP signup
+    │   │   │   ├── login/page.js   # Login (email or username) + Google OAuth
+    │   │   │   ├── signup/page.js  # 3-step OTP signup
+    │   │   │   └── forgot-password/page.js  # 3-step OTP password reset
     │   │   │
     │   │   ├── (protected)/        # Auth-required routes
     │   │   │   ├── layout.js       # Auth guard wrapper
-    │   │   │   ├── dashboard/page.js
+    │   │   │   ├── dashboard/page.js  # Meal plan display & generation
     │   │   │   ├── search/page.js
-    │   │   │   └── profile/page.js
+    │   │   │   └── profile/page.js  # TDEE calc, unit toggle (metric/imperial)
     │   │   │
     │   │   ├── pricing/page.js     # Pricing plans
     │   │   └── checkout/page.js    # Payment flow
@@ -161,7 +163,9 @@ meal-master-v2/
 | SQLite Database | ✅ | Models: User, MealPlan, Meal, Subscription, Payment |
 | JWT Authentication | ✅ | 24-hour token expiry |
 | Email OTP Verification | ✅ | 6-digit codes, 10-min expiry |
-| Password Reset Flow | ✅ | OTP-based reset |
+| Password Reset Flow | ✅ | OTP-based reset with frontend UI |
+| Forgot Password Page | ✅ | 3-step OTP flow matching signup pattern |
+| Username/Email Login | ✅ | Backend + frontend support both |
 | Google OAuth | ✅ | Fixed redirect URI mismatch |
 | CORS Configuration | ✅ | Configured for localhost:3000 |
 
@@ -183,9 +187,12 @@ meal-master-v2/
 |---------|--------|-------|
 | Daily Meal Plans | ✅ | Auto-created for each day |
 | Add Food to Meals | ✅ | With servings multiplier |
-| Remove Food from Meals | ✅ | Working |
+| Remove Food from Meals | ✅ | Working with hover-visible delete button |
 | Calorie Progress Bar | ✅ | Visual daily progress |
-| Macro Tracking | 🟡 | Data stored, UI needs enhancement |
+| Macro Tracking | 🟡 | Data stored, UI shows P/C/F per meal |
+| Meal Plan Generation | ✅ | TDEE-based algorithm with Kenya foods |
+| Meal Type Categorization | ✅ | Breakfast/Lunch/Dinner/Snack with emojis |
+| Dietary Preferences | ✅ | Vegetarian/Vegan filtering supported |
 
 ### Payments (Kenya-Focused)
 
@@ -210,13 +217,17 @@ meal-master-v2/
 | OTP Paste Support | ✅ | Auto-fill from clipboard |
 | OTP Auto-Submit | ✅ | Submits on 6th digit |
 | Session Persistence | ✅ | Email survives refresh during signup |
+| Unit Toggle (Profile) | ✅ | Metric/Imperial conversion for weight/height |
+| Profile Save Redirect | ✅ | Redirects to dashboard after save |
+| "Why Choose" Section | ✅ | 6 feature cards on landing page |
 
 ### Not Yet Implemented
 
 | Feature | Status | Priority | Notes |
 |---------|--------|----------|-------|
+| Dark/Light Theme Toggle | ❌ | Low | User preference for theme |
 | Meilisearch Integration | ❌ | Medium | Service exists, needs setup |
-| AI Meal Suggestions | ❌ | High | Planned for Pro users |
+| AI Meal Suggestions (LLM) | ❌ | Medium | Claude/GPT for smarter recommendations |
 | Weekly Meal Prep Plans | ❌ | Medium | Generate weekly plans |
 | Data Export (CSV/PDF) | ❌ | Low | Export meal history |
 | PostgreSQL Migration | ❌ | High | For production |
@@ -373,8 +384,11 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
 |--------|----------|-------------|------|
 | GET | `/api/meals/plans/today` | Get today's meal plan | Yes |
 | GET | `/api/meals/plans` | Get all meal plans | Yes |
+| GET | `/api/meals/plans/:id` | Get specific meal plan | Yes |
 | POST | `/api/meals/plans/:id/meals` | Add food to plan | Yes |
 | DELETE | `/api/meals/plans/:id/meals/:mealId` | Remove food | Yes |
+| DELETE | `/api/meals/plans/:id` | Delete meal plan | Yes |
+| POST | `/api/meals/generate` | Generate TDEE-based meal plan | Yes |
 
 ### Payments
 
@@ -407,12 +421,12 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
 │ is_vegetarian   │     ├─────────────────┤
 │ is_vegan        │     │ id (PK)         │
 │ created_at      │     │ meal_plan_id(FK)│
-│ updated_at      │     │ food_name       │
-└────────┬────────┘     │ fdc_id          │
+│ updated_at      │     │ meal_type       │  ← NEW
+└────────┬────────┘     │ food_name       │
+         │              │ fdc_id          │
          │              │ servings        │
-         │              │ calories        │
-┌────────▼────────┐     │ protein         │
-│  subscriptions  │     │ carbs           │
+┌────────▼────────┐     │ calories        │
+│  subscriptions  │     │ protein/carbs   │
 ├─────────────────┤     │ fats            │
 │ id (PK)         │     │ created_at      │
 │ user_id (FK)    │     └─────────────────┘
@@ -495,8 +509,9 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
 | CDN for Static Assets | Faster load times | 2 hours |
 | Data Export | Export meals as CSV/PDF | 4 hours |
 | PWA Support | Installable web app | 3 hours |
-| Dark/Light Theme Toggle | User preference | 2 hours |
+| Dark/Light Theme Toggle | User preference for theme | 2 hours |
 | Onboarding Tutorial | First-time user guide | 4 hours |
+| Improve Kenya Foods Data | Add more foods with accurate calories | 4 hours |
 
 ### 🔵 Phase 4: Future Features
 
@@ -516,9 +531,9 @@ NEXT_PUBLIC_API_URL=http://localhost:5000
 | Issue | Severity | Status | Workaround |
 |-------|----------|--------|------------|
 | Email codes print to terminal | Low | By Design | Configure SMTP for production |
-| Dashboard shows "there" not username | Low | Known | Profile fetch timing issue |
-| Old `app.py` causes conflicts | Medium | Document | Delete `backend/app.py` |
-| FRONTEND_URL defaults to Vite port | Low | Fixed | Set env var to :3000 |
+| Old `app.py` causes conflicts | Medium | Fixed | Deleted `backend/app.py` |
+| Kenya foods limited variety | Low | Known | 52 of 342 foods have valid calorie data |
+| Generated meals may repeat | Low | Known | Algorithm picks from limited pool |
 
 ---
 
@@ -614,5 +629,18 @@ This project is proprietary software. All rights reserved.
 ---
 
 *Last Updated: January 18, 2026*
-*Version: 2.0.0*
-*Status: 95% MVP Complete - Ready for Production Prep*
+*Version: 2.1.0*
+*Status: 98% MVP Complete - Core Features Done, Production Prep Needed*
+
+---
+
+## 📝 Recent Updates (v2.1.0)
+
+- ✅ **Forgot Password Page** - 3-step OTP flow with frontend UI
+- ✅ **Username/Email Login** - Users can now login with either
+- ✅ **Profile Unit Toggle** - Metric/Imperial conversion for weight/height
+- ✅ **Profile Save Redirect** - Redirects to dashboard after saving
+- ✅ **Landing Page Enhancement** - "Why Choose Meal Master" section with 6 feature cards
+- ✅ **Pricing Page Optimization** - Reduced card sizes for better UX
+- ✅ **Meal Plan Generation** - TDEE-based algorithm using Kenya foods database
+- ✅ **Dashboard Meal Display** - Grouped by meal type with emojis and delete functionality

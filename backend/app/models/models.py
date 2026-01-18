@@ -97,6 +97,9 @@ class Meal(db.Model):
     id = db.Column(db.Integer, primary_key=True)
     meal_plan_id = db.Column(db.Integer, db.ForeignKey('meal_plans.id'), nullable=False)
 
+    # Meal type (breakfast, lunch, dinner, snack)
+    meal_type = db.Column(db.String(20), nullable=True)
+
     # Food data
     food_name = db.Column(db.String(255), nullable=False)
     fdc_id = db.Column(db.Integer, nullable=True)
@@ -115,6 +118,7 @@ class Meal(db.Model):
         return {
             'id': self.id,
             'meal_plan_id': self.meal_plan_id,
+            'meal_type': self.meal_type,
             'food_name': self.food_name,
             'fdc_id': self.fdc_id,
             'servings': self.servings,

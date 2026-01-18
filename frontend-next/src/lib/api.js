@@ -54,6 +54,7 @@ export const mealsApi = {
   getByDate: (date) => apiClient.get('/meals/plans', { params: { date } }),
   addMeal: (planId, meal) => apiClient.post(`/meals/plans/${planId}/meals`, meal),
   removeMeal: (planId, mealId) => apiClient.delete(`/meals/plans/${planId}/meals/${mealId}`),
+  generatePlan: () => apiClient.post('/meals/generate'),
 };
 
 // Payments API

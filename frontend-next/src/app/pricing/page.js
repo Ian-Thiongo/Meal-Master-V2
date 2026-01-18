@@ -119,54 +119,54 @@ export default function PricingPage() {
         </motion.div>
 
         {/* Plans */}
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
           {plans.map((plan, i) => (
             <motion.div
               key={plan.name}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 + i * 0.1 }}
-              className={`relative bg-slate-800 rounded-2xl p-8 border ${
+              className={`relative bg-slate-800 rounded-xl p-5 border ${
                 plan.popular ? 'border-violet-500' : 'border-slate-700'
               }`}
             >
               {plan.popular && (
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                  <span className="bg-gradient-to-r from-violet-600 to-blue-600 text-white text-sm font-medium px-4 py-1 rounded-full">
+                <div className="absolute -top-3 left-1/2 -translate-x-1/2">
+                  <span className="bg-gradient-to-r from-violet-600 to-blue-600 text-white text-xs font-medium px-3 py-1 rounded-full">
                     Most Popular
                   </span>
                 </div>
               )}
 
-              <div className="mb-6">
-                <h3 className="text-2xl font-bold text-white mb-2">{plan.name}</h3>
-                <p className="text-slate-400">{plan.description}</p>
+              <div className="mb-4">
+                <h3 className="text-xl font-bold text-white mb-1">{plan.name}</h3>
+                <p className="text-sm text-slate-400">{plan.description}</p>
               </div>
 
-              <div className="mb-6">
-                <span className="text-5xl font-bold text-white">
+              <div className="mb-4">
+                <span className="text-3xl font-bold text-white">
                   {plan.price === 0 ? 'Free' : `KES ${plan.price.toLocaleString()}`}
                 </span>
                 {plan.price > 0 && (
-                  <span className="text-slate-400">{plan.period}</span>
+                  <span className="text-sm text-slate-400">{plan.period}</span>
                 )}
                 {plan.savings && (
-                  <p className="text-green-400 text-sm mt-1">{plan.savings}</p>
+                  <p className="text-green-400 text-xs mt-1">{plan.savings}</p>
                 )}
               </div>
 
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-2 mb-5">
                 {plan.features.map((feature) => (
-                  <li key={feature} className="flex items-start gap-3">
-                    <Check className="w-5 h-5 text-green-400 flex-shrink-0 mt-0.5" />
-                    <span className="text-slate-300">{feature}</span>
+                  <li key={feature} className="flex items-start gap-2">
+                    <Check className="w-4 h-4 text-green-400 flex-shrink-0 mt-0.5" />
+                    <span className="text-sm text-slate-300">{feature}</span>
                   </li>
                 ))}
               </ul>
 
               <Link
                 href={plan.href}
-                className={`block w-full py-3 rounded-xl font-semibold text-center transition ${
+                className={`block w-full py-2.5 rounded-lg font-semibold text-center text-sm transition ${
                   plan.popular
                     ? 'bg-gradient-to-r from-violet-600 to-blue-600 text-white hover:opacity-90'
                     : 'bg-slate-700 text-white hover:bg-slate-600'
